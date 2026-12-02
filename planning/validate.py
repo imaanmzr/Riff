@@ -11,7 +11,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     try:
         plan = load(args.plan)
-        ctx = context(args.plan, args.project) if plan.get('schema_version') == 2 else None
+        ctx = context(args.plan, args.project) if plan.get('schema_version') in (2, 3) else None
         errors = validate(plan, ctx)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         errors = ['Invalid input: ' + str(exc)]

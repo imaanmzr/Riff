@@ -93,7 +93,7 @@ def new_task(project, args):
                 status='DRAFT', revision=1, source_revision=source_revision,
                 requirements=[], tasks=[], reviews=[],
                 unresolved_questions=['Inspect the working tree and define acceptance criteria'])
-    plan.update(core.records.new_fields())
+    plan.update(core.records.new_fields(getattr(args, 'schema_version', 3)))
     overrides = {key: getattr(args, key, None) for key in ('profile', 'detail', 'diagrams') if getattr(args, key, None) is not None}
     resolved = core.config.resolve(project, overrides=overrides)
     # Keep presentation provenance outside the reviewed behavioral contract.

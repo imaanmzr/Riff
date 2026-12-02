@@ -1,0 +1,265 @@
+{
+  "reviewer": "/root/workflow_reviewer",
+  "independent": true,
+  "reviewed_at_utc": "2026-12-02T15:01:38.461750+00:00",
+  "baseline": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+  "verdict": "pass",
+  "coverage": {
+    "spec": "pass",
+    "quality": "pass",
+    "invariants": "pass",
+    "integration": "pass"
+  },
+  "candidate_sha256": {
+    "CHANGELOG.md": "8e557458f67c0686e3e179cba635b6293b773d6202540fc60a34bf1fc0ed2754",
+    "README.md": "d64006c359f5112e9142a6444e4d8641c46ee69e9babaa7cc57fe1f154f459e3",
+    "distribution/commands.py": "64232b20e15ab95c61df7455b9172ee28336a2d68d93b476605f93bf98b8585d",
+    "distribution/core.py": "f4feb12dd28e19233748f82cc9854503e00b951d8e9ce35c397b895c56381771",
+    "distribution/riff.py": "e50c12ff0ed548c578c95f914f144efb3d91b0f4b9f546169392ee96f6db588d",
+    "distribution/skills/riff/SKILL.md": "28173138ce89693ef62ae76d9115d3fb4d0441a75ac5e42fdb19f2523e069ac3",
+    "distribution/skills/riff/references/execution/REVIEW.md": "e8bb616d5425fadd46d3e888f2d9925ea5969d795c9879b67ec891a2b701f34a",
+    "distribution/skills/riff/references/execution/WORKFLOW.md": "964445f1f02294c29c7266ebb257e8d67dd81f991df164eff84a411c3e08e560",
+    "distribution/skills/riff/references/execution/gates.py": "1f819bd0cae0c3288468fd7a4078b80fbd3912103f9bd3eef97bd63d26c12560",
+    "distribution/skills/riff/references/planning/REPLAN.md": "81eb56144763d737d205345e54145fb9ed93e544964e7fefd33dab8dc557f4e2",
+    "distribution/skills/riff/references/planning/V3.md": "52019c2554be9a2f8ef368464d4e5cd2c83700d9fe50bbc9af9ddfdb7ad72b0a",
+    "distribution/skills/riff/references/planning/WORKFLOW.md": "2a49bb9f391c012e2c7adee34513cd160cfc4b23b6956fb93a264a987afc0629",
+    "distribution/skills/riff/references/planning/riff_core/config.py": "56da65cbb238fe723a2fa080defefa76be0c68654a92a641251c9fdaac6d408f",
+    "distribution/skills/riff/references/planning/riff_core/context_packet.py": "6bef81a223a8cdd37596a85b74388bca73d7ba780977f883d0de510cd7e9c3ca",
+    "distribution/skills/riff/references/planning/riff_core/diagnostics.py": "f75d836926cef7cd611f005f34c7ddd60a9d1c7a77856f906ec27aef96e5ab3c",
+    "distribution/skills/riff/references/planning/riff_core/evaluation.py": "180c7673faf77f663764132b65badca1f144cd848d0bc6dda9485694e3ee751c",
+    "distribution/skills/riff/references/planning/riff_core/events.py": "b660e6340d5e61747d1a0a970d66028c5847008ae81350c161b978aa1072f714",
+    "distribution/skills/riff/references/planning/riff_core/presentation.py": "6dab626e7143eff82f7f7f5bd47cac499a540c7774161372ac3f2ec021dd5511",
+    "distribution/skills/riff/references/planning/riff_core/progress.py": "c235edd67d99f32cfe1bd702fd211ccd08c705df24872b6647191fc807041897",
+    "distribution/skills/riff/references/planning/riff_core/projection.py": "35b4271b6a3a234e46f73f257083eaec3e7825daec04167970feff9796caa092",
+    "distribution/skills/riff/references/planning/riff_core/reconciliation.py": "05690f9ec0e711e12c8d840e30b081ddef49198eff705b42466f458c9b516e78",
+    "distribution/skills/riff/references/planning/riff_core/records.py": "d2065410241c2e9e0b58b15f57b1e1ad11913b029b7910d648b87503ff656de0",
+    "distribution/skills/riff/references/planning/riff_core/storage.py": "a1cd817057c8103c813cae7c6816266c98bb0c67eb3ea37788ae909d2b6e3172",
+    "distribution/skills/riff/references/planning/templates/plan.json": "674681df11ec603cec12063eea2a81369304c95044d69a1e7737daf402eeb3f8",
+    "distribution/skills/riff/references/planning/templates/plan.md": "1a0de303353e2c3c9bf02f1451431b528497ce894b20439425632049e0f1b5d5",
+    "distribution/skills/riff/references/planning/tests/test_events.py": "ea6daf5e6689ab23f7a79e955a1a80498abc230a1f98eeedaadd4e4e0aceb21e",
+    "distribution/skills/riff/references/planning/tests/test_v3.py": "e46acd9fe31d02318c779098d9f118e77ea24aab3be1da7f79f127a186c6feb3",
+    "distribution/skills/riff/references/planning/tests/v3_fixture.py": "83cba5b02573349d98c3572b770c1b13f35c843976d2153909f3bb7fa7869d33",
+    "distribution/skills/riff/references/planning/validate.py": "316b5636743ae0d928bb2d6e3f6e2170309a0e86e62d41b9165972c103a69b74",
+    "distribution/skills/riff/references/recovery/WORKFLOW.md": "8db9327ab29153b50b7dd1a16bb1e404c9189fe17feaffce1747c43bd4398533",
+    "distribution/skills/riff/references/recovery/state.py": "b7448c24afb61cf1d376dba537ec45e1564054b38bcb745ba226e458b2fec7ac",
+    "distribution/skills/riff/references/recovery/tests/test_v3_recovery.py": "7c9d717eaac175e7028d3eb55310cf86b371f991817e72b1cbb5fd128e7aff17",
+    "distribution/skills/riff/references/routing/WORKFLOW.md": "eb46ed053160cf3449e92de13d87c5289a6fc1ed24e63b34d314222c00dae591",
+    "distribution/skills/riff/references/routing/router.py": "2210fb17c774d2f802e36ffb8cd22a80cfa585688d867cdf42b495718c3b0dd1",
+    "distribution/skills/riff/references/routing/tests/test_v3_router.py": "1a76025293bc3ec7659c9b868539926113645ac608d92747a76db387efc26824",
+    "distribution/task_commands.py": "5f629d693ff4c40210cead5e6d02c20d513edb811aa385fff23255bbfa6412b8",
+    "distribution/tests/test_features.py": "ade10a3a13e979a63d87a5a9be60c2fb05dcb9bad9a91b980b2bd7134d5658a8",
+    "distribution/tests/test_v3_cli.py": "6b450a5d8893ae36a8495b82da7e9035fd1f90a4b0096c8bf70c249ea1c1349a",
+    "docs/architecture.md": "01e557dea77c1c97005406355df0ff163f259ba31c17073b4f6916188b5cc2ae",
+    "docs/commands.md": "6809195091bc16e98b55f6e9449336fa8a47e03d2c6964b8e7cf2b7919de12a6",
+    "docs/features.md": "e9a85dce9eeec56ffb1892f4cad62a316bff1d91c77961fdc7759bd4e88a1522",
+    "docs/scoped-workflow.md": "d6d7c657dc86c650413252f470ff44d5406e2065d7200168715f6f087a931e58",
+    "execution/REVIEW.md": "e8bb616d5425fadd46d3e888f2d9925ea5969d795c9879b67ec891a2b701f34a",
+    "execution/WORKFLOW.md": "964445f1f02294c29c7266ebb257e8d67dd81f991df164eff84a411c3e08e560",
+    "execution/gates.py": "1f819bd0cae0c3288468fd7a4078b80fbd3912103f9bd3eef97bd63d26c12560",
+    "planning/REPLAN.md": "81eb56144763d737d205345e54145fb9ed93e544964e7fefd33dab8dc557f4e2",
+    "planning/V3.md": "52019c2554be9a2f8ef368464d4e5cd2c83700d9fe50bbc9af9ddfdb7ad72b0a",
+    "planning/WORKFLOW.md": "2a49bb9f391c012e2c7adee34513cd160cfc4b23b6956fb93a264a987afc0629",
+    "planning/riff_core/config.py": "56da65cbb238fe723a2fa080defefa76be0c68654a92a641251c9fdaac6d408f",
+    "planning/riff_core/context_packet.py": "6bef81a223a8cdd37596a85b74388bca73d7ba780977f883d0de510cd7e9c3ca",
+    "planning/riff_core/diagnostics.py": "f75d836926cef7cd611f005f34c7ddd60a9d1c7a77856f906ec27aef96e5ab3c",
+    "planning/riff_core/evaluation.py": "180c7673faf77f663764132b65badca1f144cd848d0bc6dda9485694e3ee751c",
+    "planning/riff_core/events.py": "b660e6340d5e61747d1a0a970d66028c5847008ae81350c161b978aa1072f714",
+    "planning/riff_core/presentation.py": "6dab626e7143eff82f7f7f5bd47cac499a540c7774161372ac3f2ec021dd5511",
+    "planning/riff_core/progress.py": "c235edd67d99f32cfe1bd702fd211ccd08c705df24872b6647191fc807041897",
+    "planning/riff_core/projection.py": "35b4271b6a3a234e46f73f257083eaec3e7825daec04167970feff9796caa092",
+    "planning/riff_core/reconciliation.py": "05690f9ec0e711e12c8d840e30b081ddef49198eff705b42466f458c9b516e78",
+    "planning/riff_core/records.py": "d2065410241c2e9e0b58b15f57b1e1ad11913b029b7910d648b87503ff656de0",
+    "planning/riff_core/storage.py": "a1cd817057c8103c813cae7c6816266c98bb0c67eb3ea37788ae909d2b6e3172",
+    "planning/templates/plan.json": "674681df11ec603cec12063eea2a81369304c95044d69a1e7737daf402eeb3f8",
+    "planning/templates/plan.md": "1a0de303353e2c3c9bf02f1451431b528497ce894b20439425632049e0f1b5d5",
+    "planning/tests/test_events.py": "ea6daf5e6689ab23f7a79e955a1a80498abc230a1f98eeedaadd4e4e0aceb21e",
+    "planning/tests/test_v3.py": "e46acd9fe31d02318c779098d9f118e77ea24aab3be1da7f79f127a186c6feb3",
+    "planning/tests/v3_fixture.py": "83cba5b02573349d98c3572b770c1b13f35c843976d2153909f3bb7fa7869d33",
+    "planning/validate.py": "316b5636743ae0d928bb2d6e3f6e2170309a0e86e62d41b9165972c103a69b74",
+    "recovery/WORKFLOW.md": "8db9327ab29153b50b7dd1a16bb1e404c9189fe17feaffce1747c43bd4398533",
+    "recovery/state.py": "b7448c24afb61cf1d376dba537ec45e1564054b38bcb745ba226e458b2fec7ac",
+    "recovery/tests/test_v3_recovery.py": "7c9d717eaac175e7028d3eb55310cf86b371f991817e72b1cbb5fd128e7aff17",
+    "routing/WORKFLOW.md": "eb46ed053160cf3449e92de13d87c5289a6fc1ed24e63b34d314222c00dae591",
+    "routing/router.py": "2210fb17c774d2f802e36ffb8cd22a80cfa585688d867cdf42b495718c3b0dd1",
+    "routing/tests/test_v3_router.py": "1a76025293bc3ec7659c9b868539926113645ac608d92747a76db387efc26824",
+    "tools/qualify_v3.py": "07987452e3dabe54b0ef04ec7a3021b4dd4ab86356669cba96cb754eeca32889",
+    "tools/verify_release.py": "dc2ee84ae2cdc2d5b5f9223afa567773e3afb191b0ef9d61388c66760b75926e"
+  },
+  "excluded": "Mutable docs/work/workflow-v3 evidence; generated artifacts excluded by Git ignore rules.",
+  "findings": [],
+  "resolved_findings": [
+    "WR1-01",
+    "WR1-02",
+    "WR1-03",
+    "WR1-04",
+    "WR1-05",
+    "WR2-01",
+    "WR2-02",
+    "WR2-03",
+    "WR3-01",
+    "WR3-02",
+    "WR4-01",
+    "Standalone recovery now preserves actual current progress against old contract/source.",
+    "WR6-02",
+    "WR6-03"
+  ],
+  "independent_current_checks": [
+    {
+      "test": "standalone recovery preserves newer progress",
+      "exit_code": 0
+    },
+    {
+      "test": "changed contract/checkpoint bypass rejected",
+      "exit_code": 0
+    },
+    {
+      "test": "narrower integrated dependency authorization retained",
+      "exit_code": 0
+    },
+    {
+      "test": "compact preview full-state CAS regression",
+      "exit_code": 0
+    },
+    {
+      "test": "explicit resolved same-candidate check retry regression",
+      "exit_code": 0
+    },
+    {
+      "test": "unrelated/unresolved failure protection regression",
+      "exit_code": 0
+    }
+  ],
+  "other_evidence": [
+    "plan-review.json",
+    "review-rounds.json",
+    "live-fixture-review.json",
+    "regressions.json"
+  ],
+  "limits": [
+    "Actual source and combined-tree review passed for the exact 73-file changed candidate; all249 qualified tree file fingerprints independently match the full qualification manifest.",
+    "Actual toy fixture reviews and controlled record replays are separate evidence; no full host end-to-end or provider token-cost benchmark is claimed.",
+    "Five platform skips are recorded in otherwise-passing regression suites; qualification does not publish or deploy the package."
+  ],
+  "cleanup": "All reviewer-started verification and test processes exited. Package evidence reports process-tree cleanup verified; no application/server was started by reviewer.",
+  "prior_rounds": [
+    {
+      "reviewed_at_utc": "2026-12-02T14:54:07.201117+00:00",
+      "verdict": "changes_required",
+      "coverage": {
+        "spec": "changes_required",
+        "quality": "changes_required",
+        "invariants": "pass_for_reviewed_safety_boundaries"
+      },
+      "findings": [
+        {
+          "id": "WR6-02",
+          "priority": "P2",
+          "location": "planning/riff_core/events.py:process changes projection",
+          "subject": "Record preview repeats unchanged task histories",
+          "status": "open",
+          "reproduction": "A pending->running preview includes unrelated B evidence_history before and after; 100KB unrelated historical payload produces ~201KB preview.",
+          "resolution_check": "Return exact path-scoped recursive changes and keep CAS digest bound to full state; assert unrelated history absent."
+        },
+        {
+          "id": "WR6-03",
+          "priority": "P2",
+          "location": "planning/riff_core/events.py:record_check; evaluation.py:bundle_errors",
+          "subject": "Failed same-candidate check cannot be superseded by a resolved successful rerun",
+          "status": "open",
+          "reproduction": "Record exit1 then exit0 for the same command/snapshot/contract. Old exit1 remains active and can_integrate remains false. No event archives a resolved failed attempt without changing source.",
+          "resolution_check": "Explicit attempt identity/supersession with resolution evidence retains failure history; unrelated or unresolved failed attempts still block."
+        }
+      ]
+    },
+    {
+      "reviewed_at_utc": "2026-12-02T14:57:56.989702+00:00",
+      "verdict": "source_review_pass_integration_pending",
+      "coverage": {
+        "spec": "pass",
+        "quality": "pass",
+        "invariants": "pass",
+        "integration": "pending_final_qualification"
+      },
+      "findings": []
+    }
+  ],
+  "integration_revision": "sha256:f14860e6f42e91e9adb1711de4d247b514576d26292e75f3cad602c7a0f18556",
+  "qualification": {
+    "regression_tests": 239,
+    "skipped": 5,
+    "checks": [
+      {
+        "name": "planning",
+        "exit_code": 0,
+        "tests": 93,
+        "skipped": 0,
+        "evidence": "checks/planning.log"
+      },
+      {
+        "name": "execution",
+        "exit_code": 0,
+        "tests": 12,
+        "skipped": 0,
+        "evidence": "checks/execution.log"
+      },
+      {
+        "name": "recovery",
+        "exit_code": 0,
+        "tests": 21,
+        "skipped": 1,
+        "evidence": "checks/recovery.log"
+      },
+      {
+        "name": "routing",
+        "exit_code": 0,
+        "tests": 30,
+        "skipped": 0,
+        "evidence": "checks/routing.log"
+      },
+      {
+        "name": "distribution",
+        "exit_code": 0,
+        "tests": 83,
+        "skipped": 4,
+        "evidence": "checks/distribution.log"
+      },
+      {
+        "name": "parity",
+        "exit_code": 0,
+        "tests": null,
+        "skipped": 0,
+        "evidence": "checks/parity.log"
+      },
+      {
+        "name": "whitespace",
+        "exit_code": 0,
+        "tests": null,
+        "skipped": 0,
+        "evidence": "checks/whitespace.log"
+      }
+    ],
+    "package_commands": 60,
+    "package_status": "passed",
+    "archives_sha256": {
+      "riff_workflow-1.0.0rc1-py3-none-any.whl": "04d40ac9449c700986bba14e647b5624d21d8044f6852bd6f29aa34bad7efe58",
+      "riff_workflow-1.0.0rc1.tar.gz": "83417990921f162c335df5fa4b053e34f346415f4486ec5dc7b3c4a530178766"
+    }
+  },
+  "qualification_evidence_sha256": {
+    "docs/work/workflow-v3/regressions.json": "1a07562da29a15cfb1b32c45a2a8a2ec7d6d02e31346abc7f1c124672b579b6d",
+    "docs/work/workflow-v3/packages.json": "22c45fa8ca7ce5ca0cc43c30f99a02ceeb77c02681e4c04c8a6347c91df3f9cc",
+    "dist/workflow-v3-qualification-20261202-final/package-verification.json": "3f945fa87f631cdeca09ffdd0ee884849e10c55257601f7b33ba679c5d07ec77",
+    "docs/work/workflow-v3/checks/planning.log": "c3d9d54973148ec0572ca572ca4d62ef066920cda3a821c7fb9e4fc81b3dada2",
+    "docs/work/workflow-v3/checks/execution.log": "3491a12521010826f3399fb49cd3245a2a4528c33233894e31a514fe44c74155",
+    "docs/work/workflow-v3/checks/recovery.log": "946ef05526998181cd98d8d41d42e5d0525b474236bc2828867d78deb5df622d",
+    "docs/work/workflow-v3/checks/routing.log": "4220932c4c3685df5a28c2f8adcd9f19c22846986428dd087c1d8e0496c1ab2e",
+    "docs/work/workflow-v3/checks/distribution.log": "a193409a7c54c7a3666819609b4ff43c0dafac5a777ef2b250c2828941daf046",
+    "docs/work/workflow-v3/checks/parity.log": "b2c682fdec4310c53cf8e6f87c2abd1cebc28f9d4f5cb697df265994ac60ac31",
+    "docs/work/workflow-v3/checks/whitespace.log": "bf6b48d1a2cdd86f3078acd02b8a68b0cffe0ebf07130b7f46cbec1432840c9b",
+    "docs/work/workflow-v3/checks/packages.log": "9f02fdf7693d2eca675608fda3d7fd065297154bdf4dfcea0e84813d0ebe4797",
+    "docs/work/workflow-v3/candidate-manifest.json": "c107bd8eea22bf7243e1afda05949eac812dd0cf66fc93873c43351b1fc44d60"
+  },
+  "changed_files_manifest_digest": "sha256:db304dffa1ea171b66a3f4ab7d51bd71670f3c8572d1c7a8bed83f1369a8ca9c",
+  "qualified_tree_manifest_digest": "f14860e6f42e91e9adb1711de4d247b514576d26292e75f3cad602c7a0f18556",
+  "qualified_tree_files": 249
+}

@@ -38,9 +38,19 @@ def export_text(path, content, directory, project, overwrite=False):
 def task_operation(project, args):
     directory = commands.task_directory(project, args.task)
     operation = args.action
+    if operation == 'context':
+        from riff_core.context_packet import create
+        emit(create(directory, project, args.operation, args.task_id), True)
+        return 0
+    if operation == 'record':
+        from riff_core.events import process
+        result = process(directory, project, core.records.load(args.input), args.apply, args.proposal_digest)
+        emit(result, True)
+        return 0
     if operation == 'migrate':
         manifest = json.loads(Path(args.manifest).read_text(encoding='utf-8')) if getattr(args, 'manifest', None) else None
-        result = core.storage.migrate(directory / 'plan.json', apply=args.apply, project=project, manifest=manifest)
+        result = core.storage.migrate(directory / 'plan.json', apply=args.apply, project=project, manifest=manifest,
+                                      target_schema=getattr(args, 'target_schema', None))
         # Keep the existing JSON result, with concrete task IDs in new guidance.
         result['guidance']['next_steps'] = [step.replace('TASK', args.task) for step in result['guidance']['next_steps']]
         emit(result, True)
@@ -50,6 +60,15 @@ def task_operation(project, args):
     if operation == 'diff':
         return compare(directory, args)
     plan, run, report = core.inspect(directory, project)
+    stage_errors = None
+    if operation == 'check':
+        if plan.get('schema_version') == 3:
+            from riff_core.evaluation import check_errors
+            stage = args.stage or 'plan'
+            stage_errors = check_errors(report, stage, args.task_id)
+            report.update(requested_stage=stage, requested_task_ids=args.task_id, check_errors=stage_errors)
+        elif args.stage or args.task_id:
+            raise ValueError('Stage checks require explicit migration to schema 3')
     if operation in ('show', 'explain', 'check'):
         if args.json:
             emit(dict(task=args.task, title=plan.get('title'), plan=plan if operation == 'show' else None, **report), True)
@@ -59,8 +78,12 @@ def task_operation(project, args):
             settings = core.config.resolve(project, plan)['presentation']
             emit(render_markdown(plan, authored, report, args.detail or settings['detail'], args.diagrams or settings['diagrams']))
         else:
-            emit(core.diagnostics.text_report(plan, report))
-        return int(operation == 'check' and report['evaluated_status'] != 'READY')
+            rendered = core.diagnostics.text_report(plan, report)
+            if stage_errors is not None:
+                rendered += '\nRequested stage: ' + report['requested_stage'] + (' passed' if not stage_errors else ' blocked')
+                rendered += ''.join('\n- ' + error for error in stage_errors)
+            emit(rendered)
+        return int(bool(stage_errors) if stage_errors is not None else operation == 'check' and report['evaluated_status'] != 'READY')
     if operation == 'graph':
         graph = core.records.generated_sections(plan)['graph']
         output = graph.removeprefix('```mermaid\n').removesuffix('\n```') + '\n'
@@ -96,15 +119,27 @@ def recovery_operation(project, directory, args):
             raise ValueError('Checkpoint must not fingerprint itself')
     manifest = core.recovery.fingerprint(project, names)
     ctx = dict(task_dir=directory, project=project, effective_behavior=core.config.resolve(project, plan)['behavior'])
+    if plan.get('schema_version') == 3:
+        from riff_core.evaluation import inventory
+        manifest = dict(inventory(plan, ctx), **manifest)
     if args.action == 'reconcile':
-        emit(core.recovery.reconcile(core.recovery.load(path), plan, manifest, context=ctx), True)
+        saved = core.recovery.load(path)
+        changed_run = False
+        if plan.get('schema_version') == 3 and (directory / 'run.json').exists():
+            actual = core.records.load(directory / 'run.json')
+            changed_run = core.records.digest(actual) != core.records.digest(saved['run'])
+            saved = dict(saved, run=actual)
+        proposal = core.recovery.reconcile(saved, plan, manifest, context=ctx)
+        if plan.get('schema_version') == 3:
+            proposal['recovery']['run_changed_since_checkpoint'] = changed_run
+        emit(proposal, True)
         return 0
     run = core.records.load(directory / 'run.json')
     data = core.recovery.checkpoint(plan, run, manifest)
     if path.exists():
         prior = core.recovery.load(path)
         data['history'] = prior.get('history', []) + [{'previous_run': prior['run'], 'previous_plan': prior['plan'], 'previous_manifest': prior['manifest']}]
-    if plan.get('schema_version') == 2:
+    if plan.get('schema_version') in (2, 3):
         data['authored_digest'] = core.records.authored_digest(directory, plan)
         data['config_digest'] = core.records.digest(ctx['effective_behavior'])
     saved = core.recovery.save(path, data, args.expected_generation)
@@ -122,7 +157,7 @@ def compare(directory, args):
     else:
         prior = core.recovery.load(source)['plan']
     for value in (current, prior):
-        if type(value.get('schema_version', 1)) is not int or value.get('schema_version', 1) not in (1, 2):
+        if type(value.get('schema_version', 1)) is not int or value.get('schema_version', 1) not in (1, 2, 3):
             raise ValueError('Unsupported schema version in comparison')
     changed = {key: {'before': prior.get(key), 'after': current.get(key)}
                for key in sorted(set(prior) | set(current)) if prior.get(key) != current.get(key) or (key in prior) != (key in current)}

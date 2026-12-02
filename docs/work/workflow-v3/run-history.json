@@ -1,0 +1,47 @@
+{
+  "authorized": true,
+  "plan_revision": 1,
+  "base_revision": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+  "integration_owner": "/root",
+  "status": "running",
+  "blockers": [],
+  "authorization_reference": "Explicit user PLEASE IMPLEMENT THIS PLAN, 2026-11-30",
+  "tasks": {
+    "T1": {
+      "state": "review",
+      "agent": "/root",
+      "checks": [],
+      "reviews": []
+    },
+    "T2": {
+      "state": "review",
+      "agent": "/root",
+      "checks": [],
+      "reviews": []
+    },
+    "T3": {
+      "state": "review",
+      "agent": "/root",
+      "checks": [],
+      "reviews": []
+    },
+    "T4": {
+      "state": "review",
+      "agent": "/root",
+      "checks": [],
+      "reviews": []
+    },
+    "T5": {
+      "state": "running",
+      "agent": "/root",
+      "checks": [],
+      "reviews": []
+    },
+    "T6": {
+      "state": "pending",
+      "agent": null,
+      "checks": [],
+      "reviews": []
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Recovery 0.3
 
+For schema 3, [Scoped workflow](../planning/V3.md) supersedes whole-run drift
+invalidation below. Rebuild scoped source inventories (including additions),
+inspect current run changes since checkpoint, and retain evidence only with
+snapshot-bound independent applicability. Keep old subjects unchanged. The
+checkpoint checksum/archive format and generation checks remain unchanged.
+
 Use for save/checkpoint, handoff, interruption, and resume requests. Read planning
 and execution workflows. Preserve authorization already given; do not mistake a
 checkpoint's boolean for new permission. Never replay external actions on resume.

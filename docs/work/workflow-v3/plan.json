@@ -1,0 +1,476 @@
+{
+  "schema_version": 2,
+  "requirement_details": [
+    {
+      "id": "R1",
+      "description": "Stage-scoped prerequisites",
+      "acceptance_checks": [
+        "C1"
+      ]
+    },
+    {
+      "id": "R2",
+      "description": "Shared evaluator and legacy compatibility",
+      "acceptance_checks": [
+        "C2"
+      ]
+    },
+    {
+      "id": "R3",
+      "description": "Scoped evidence recovery",
+      "acceptance_checks": [
+        "C3"
+      ]
+    },
+    {
+      "id": "R4",
+      "description": "Execution intent and bounded reviews",
+      "acceptance_checks": [
+        "C4"
+      ]
+    },
+    {
+      "id": "R5",
+      "description": "Context and record CLI helpers",
+      "acceptance_checks": [
+        "C5"
+      ]
+    },
+    {
+      "id": "R6",
+      "description": "Explicit migration and packaged delivery",
+      "acceptance_checks": [
+        "C6"
+      ]
+    },
+    {
+      "id": "R7",
+      "description": "Independent review coverage and selective instructions",
+      "acceptance_checks": [
+        "C7"
+      ]
+    },
+    {
+      "id": "R8",
+      "description": "Regression and behavioral qualification",
+      "acceptance_checks": [
+        "C8"
+      ]
+    }
+  ],
+  "acceptance_checks": [
+    {
+      "id": "C1",
+      "requirements": [
+        "R1"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C2",
+      "requirements": [
+        "R2"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C3",
+      "requirements": [
+        "R3"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C4",
+      "requirements": [
+        "R4"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C5",
+      "requirements": [
+        "R5"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C6",
+      "requirements": [
+        "R6"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C7",
+      "requirements": [
+        "R7"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    },
+    {
+      "id": "C8",
+      "requirements": [
+        "R8"
+      ],
+      "procedure": "Inspect corresponding v3 regression tests and final verification.json",
+      "expected": "Required safety and functionality cases pass"
+    }
+  ],
+  "decisions": [],
+  "evidence": [],
+  "reports": [],
+  "reviewed_artifacts": [
+    "plan.md"
+  ],
+  "source_manifest": {
+    "CONTRIBUTING.md": "7dde45180455c5e3e76e6b2f7903dd7dd63a8642a63b6b7fc4fe218ba5356a57",
+    "README.md": "f45397d652fca2c0cf5f2abfae7ce0557d40afbc26e9d3c1a6e2be36cb635599",
+    "distribution/INSTALL.md": "b11f4752c7788cc37edb43960944100e8985f6c7f89ad02a825183d228f56b37",
+    "distribution/LICENSE": "354b9a14a8f57b8e2b130699400ac4b3b7be76340aa5bfee0ec53b7ec03ed0d6",
+    "distribution/RIFF.md": "3e83beb10f6f63d44e946d1929482fad6fd73e6c635a256a03f74b3574074fa2",
+    "distribution/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "distribution/assets/README.md": "9087c4451139ab8fe03ed0ace084bae9b58646fdcaf6a1cd1e02d498b76679c6",
+    "distribution/assets/manifest.json": "74bde671f54fc46ab6885f461ae2d229372dba9746d8c3a65abb0306db497dcc",
+    "distribution/assets/markdown-it.LICENSE": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473",
+    "distribution/assets/markdown-it.min.js": "38c70a1e7ca91ab40e2d9e6e60129851a717ed1c7d4acbbdd41bf9503791cf68",
+    "distribution/assets/mermaid.LICENSE": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80",
+    "distribution/assets/mermaid.min.js": "07e37dfa97b337ccc85365d57eddf99b9706f09db3b59b260d0333b23b343c4b",
+    "distribution/commands.py": "84b49ceb6cca64228ed85beabd88776c899103fb663bfe6dfbc4d0c5d2125a55",
+    "distribution/core.py": "b6e5bcae07bbde674a9b0c1b06f9179bf35edd2461d29bace0e26f216d31dc1a",
+    "distribution/git_visibility.py": "c2b6411e6af57ce5b7f9608a44fb216dfce6487aaf8324c265a5819db296620c",
+    "distribution/install.py": "92b9705052edcde555ad0798991809fd33779fa78c185e13e65128672df519a4",
+    "distribution/riff": "e55e59b82cb9a55cdacef828574c20bcd9671b9e39df6d9c3da5fb749302a8e4",
+    "distribution/riff.py": "d5cec8e086483e56d78c5601f62df852c6f0ead33b8ae2cec93473a3e5d384b3",
+    "distribution/skills/riff/LICENSE": "354b9a14a8f57b8e2b130699400ac4b3b7be76340aa5bfee0ec53b7ec03ed0d6",
+    "distribution/skills/riff/SKILL.md": "1f0f831060e9acc839930ae5f8dbacc825b38e20f3e87f1027d27735a928c76b",
+    "distribution/skills/riff/agents/openai.yaml": "a1791f5f4bbb7aeb79c74d7a1d94db6b0905344beb0baef021bc327a3c68d95a",
+    "distribution/skills/riff/references/execution/IMPLEMENTATION.md": "191d085094d5995ec8183fc2fa70597bbba7402f0e8d38eaa104e67b63c4f444",
+    "distribution/skills/riff/references/execution/README.md": "0e7059cd472c309402f953aea6aa2871135d65f3ddf580ec28f14ef07b58d981",
+    "distribution/skills/riff/references/execution/REVIEW.md": "efd74a513aaebe655425a17ebe6a312dbb6a610005d3f3100bc0a383c5e28afa",
+    "distribution/skills/riff/references/execution/WORKFLOW.md": "3bb8fbd5e14a46c5caf539bdaf942a2c9bf3d51d8269f3f40c5df50bd725702e",
+    "distribution/skills/riff/references/execution/gates.py": "d2b44769ac599281dee350fe518576283b5023cc3f6088f34579b97f96e4fcf7",
+    "distribution/skills/riff/references/execution/template.json": "e8e8b793a78b1d057118be0034df424ddb426dc40dbc319c9915451217ec80ae",
+    "distribution/skills/riff/references/execution/tests/test_gates.py": "7b05882723fde090ca7b213b32c3017d4a6c4783c402287335087e2304d8b560",
+    "distribution/skills/riff/references/hosts.md": "5ad9b2def93edf8fed9c46fd673713fabe6a577b83abfdf05e7df1436deb0b86",
+    "distribution/skills/riff/references/planning/DEBUG.md": "578800d1aadcf1c3071254dc10fff504daea7e0b3bdc0cce9a03f1bcdfc66b92",
+    "distribution/skills/riff/references/planning/DESIGN.md": "e2823098d72d343d6b579fe207fa9a6d475c63e881c197bad2b3fbe6adc7d00f",
+    "distribution/skills/riff/references/planning/DOCUMENTATION.md": "83102cb1e5e2f836cfb17141a6e3366a3c134ce7f68649121a24d50160f1498a",
+    "distribution/skills/riff/references/planning/INTERVIEW.md": "54ccf4d3a1c73e6cea34ab014e70c0d3809ed2dad576fa76bd696c1e9023b658",
+    "distribution/skills/riff/references/planning/ONBOARD.md": "3cdf571804e76e68cc4e445756a95497699894fa9ff05bb55e55c799b69a9867",
+    "distribution/skills/riff/references/planning/README.md": "2cf2094ffa424df066fd2e726d8ed9e95d2e3f3ad2d30f7aa8161168c4f8d078",
+    "distribution/skills/riff/references/planning/RECORDS.md": "2eb5a6bcd781997cc225816691d7a3e9b7615a2091e486e2e11a5e0876434714",
+    "distribution/skills/riff/references/planning/REPLAN.md": "a3da746440ded80ff85e07d6d2bf2c940dd0a2179d611452c27ea3d9a8d87679",
+    "distribution/skills/riff/references/planning/RESEARCH.md": "51bef247c003fa54a92374f1438f1fe1d7b97ffff2f47f1bcabdb0d5c01bd2e7",
+    "distribution/skills/riff/references/planning/WORKFLOW.md": "448316cf2bb84b1a5900d97353e726cdcbccf1203f31a6a95f533b67e00d4f4a",
+    "distribution/skills/riff/references/planning/riff_core/__init__.py": "698509132d0b5b011c0c1e0e991ad6d26c2626a254a8c13b22388653f3cba3e3",
+    "distribution/skills/riff/references/planning/riff_core/config.py": "31a6fe276d00c5ef9a67e552a3ac6d8131bb2c4e88145d526a0cbf68711f8ef8",
+    "distribution/skills/riff/references/planning/riff_core/diagnostic_runner.py": "a4a2bdd868a4030173b69b322327888e3f39e7dc28cf1075ec440c5ab9b7ad9b",
+    "distribution/skills/riff/references/planning/riff_core/diagnostics.py": "95c5a820f35ffbd129ae59e8f0bd673896067ab9150fc7b54b23f6e068ed5ea1",
+    "distribution/skills/riff/references/planning/riff_core/onboarding.py": "ee4c0ef78c2c5931f79692de8c5913b9589a977333602bbdf3b8f2108d1f8ac8",
+    "distribution/skills/riff/references/planning/riff_core/presentation.py": "c5140ee23e7740fdf9ff9c108f511524ef822722fb8b3742f1582b3c05354ecd",
+    "distribution/skills/riff/references/planning/riff_core/progress.py": "a5b7a764a6ec10af22f1ab9c5d67507ebdc437c075b4e1a711aac6251b3b33cf",
+    "distribution/skills/riff/references/planning/riff_core/records.py": "9572a0fda66549a8c1c8c3f351a3d5e9bbcbc3b114af5107738486720e45422c",
+    "distribution/skills/riff/references/planning/riff_core/reports.py": "ec452add91140c7595263c9fff66a0e538eedf301806a390eff48504cd785eb3",
+    "distribution/skills/riff/references/planning/riff_core/storage.py": "bf74faa43785fe034b3c072f847887c0d788cefbc1c50d3b2f708347d14fde92",
+    "distribution/skills/riff/references/planning/templates/debug.json": "e7bf238cd0b722fa1107cecbc8b277f83a785f9a94df12a3511a39ba0d177124",
+    "distribution/skills/riff/references/planning/templates/debug.md": "e85370b1141a90490ede2ab89b27b2daed6bc0ee0a19534a6319c55959c5abfb",
+    "distribution/skills/riff/references/planning/templates/plan.json": "eb385a4217232230587d8de739f089e922e72d591f3d4f8ed4ea97570a7787f0",
+    "distribution/skills/riff/references/planning/templates/plan.md": "75204d744c9649d2a5ed11ed352ff92601bbd4ed9ebd28eea358f713b979fdcf",
+    "distribution/skills/riff/references/planning/templates/project-guide.md": "ea8b7bd5cfdb41ec218e1becc3a2d1aa6cc5e0b052de627e27d0dec36c521764",
+    "distribution/skills/riff/references/planning/templates/project.json": "265e803399d3ed7727dc3b224f7d15fe7d955c57d9befd3b99cd4db996fdab0f",
+    "distribution/skills/riff/references/planning/templates/replan.json": "03e27716e25eecd7da88c93678c4ade1d3db8de75590fcd623d7005725cc7d09",
+    "distribution/skills/riff/references/planning/templates/replan.md": "11d7623a8ff99ee25a291ea824193d349fb3539a5a0e295532a68383e21f2a2e",
+    "distribution/skills/riff/references/planning/templates/research.json": "e7b2f09f27913e0cdc170d7e5dbe5b3460ac41b762094f71e2bb9109107af151",
+    "distribution/skills/riff/references/planning/templates/research.md": "2945cab56d6acda510f391562ca19e4fb3ef2d5b33d6dddca68d44dde1ec2b10",
+    "distribution/skills/riff/references/planning/tests/scenarios.md": "59e2f0e2fd83e712d249e36f6fa0b795bae15bbb03ca143025b7246566829db5",
+    "distribution/skills/riff/references/planning/tests/test_presentation.py": "4cdbe3f1afffddd7240ac943bfc8402d759cd57352ed20f57ef3efe4997d7296",
+    "distribution/skills/riff/references/planning/tests/test_progress.py": "a1d49482097cf30ba026ecddb094ff16f92f7630b3310972df726ee7422068cb",
+    "distribution/skills/riff/references/planning/tests/test_records.py": "9878582c037918c0b88c78807185e72035b53474db34ee09fcc794eb4dd4b521",
+    "distribution/skills/riff/references/planning/tests/test_reports.py": "f5e684a4e76451007e07d228d1bea2027cb66a4d72801f74a522b063828b55df",
+    "distribution/skills/riff/references/planning/tests/test_validate.py": "46f14d94042e929279cfd5f306c87f537602f018f69880fdb52c78795c8f5852",
+    "distribution/skills/riff/references/planning/validate.py": "03bf5f4c53eb89958aef758863469c4b503515c65cca8edf8b6e3aa3b30a33a1",
+    "distribution/skills/riff/references/recovery/README.md": "c9b0874f892bb8c376f0fa2e4e1af86c43124d1b3513fb707301f090a84ef787",
+    "distribution/skills/riff/references/recovery/WORKFLOW.md": "d555360db27f01340506f735d3b874ba88ae5a9be586d072fa39afdc354d12a6",
+    "distribution/skills/riff/references/recovery/state.py": "37620df124d35b6ab15ee4c6f7f27bd3393f61fc2cf21d96e22f91da51b47c5c",
+    "distribution/skills/riff/references/recovery/templates/handoff.md": "01b9e5156ca12d86a1ebfbc9f272c193ba2da6749a2a75143879e2a93c00f89a",
+    "distribution/skills/riff/references/recovery/tests/test_state.py": "86e27cc0fe7b567ab7cb4c0deb3b7ad92434abc526cd93fef41ca2ee88180506",
+    "distribution/skills/riff/references/routing/ADAPTERS.md": "5c8daa118fdbe5485dfe942389b15ad7660db17884e00c7b2520d209b97165b8",
+    "distribution/skills/riff/references/routing/README.md": "c5c11301e644985c04defb7cc364a0d50d9766ffc9d74257db3a9ffa18f6c954",
+    "distribution/skills/riff/references/routing/WORKFLOW.md": "e6441f558770ecc077c250eb9cc0a1ccb5b6cdae05add496a94633fac1777035",
+    "distribution/skills/riff/references/routing/adapters.py": "f31170631e4853655811e85a73e57a78b170e9bf76c66ae726dcbecdf02c81a7",
+    "distribution/skills/riff/references/routing/config.json": "1cbd65c9c6ceab9054276b8a3a31fadac2cbbf18ee990083194656d9b458ad8d",
+    "distribution/skills/riff/references/routing/evaluation-template.json": "4665042254ebbb74b97f1ca63734feafc9099cc1a403ad8833f35f32f7e0a69b",
+    "distribution/skills/riff/references/routing/host.example.json": "09d0827d9cd1348de244b039040528813985f4402eaa84fb0605c1372a03f8c5",
+    "distribution/skills/riff/references/routing/router.py": "6d249843ed1d33579621241a6372b05a75eec96f810ad4fbe4f998ec8dc8b35f",
+    "distribution/skills/riff/references/routing/tests/test_adapters.py": "d06bb3d284c0884dfe1138e906eca93c7155a35054e702e0d6a9c98cd529c6be",
+    "distribution/skills/riff/references/routing/tests/test_router.py": "5a2782e906ea57d07fe09bb87363458edaff8a38ed1e8834f727f98e3cd26bbe",
+    "distribution/status_view.py": "a79e28d7a694801459e6ad3d8dc23dfd2373151cfb32c3d20fb8fef7e1e1d07c",
+    "distribution/task_commands.py": "9512976aa7f4c255c021849147f4ebcf87c3ce75cc53f3f102c821d39017db7b",
+    "distribution/tests/test_cli.py": "c8e072a4a3d4140b1b929a302fe9d379e8c0ab1f0989e8c8c3d3b43eb996fb36",
+    "distribution/tests/test_elicitation.py": "5bb0b2030e411c0cc0f08ace5ea5b41e0cd0b5f3b16fbfa6715604e17914d8ed",
+    "distribution/tests/test_features.py": "a13bee562500a47f241f04fafd33c16a127377c7337538324a033c2f1a59f5f9",
+    "distribution/tests/test_install.py": "5f13c0d8e100d5357e6d2a58577ca227d56c53e1683d195ef8c73f08732ac590",
+    "distribution/tests/test_onboarding.py": "23a3fede959ed89c11654e74a1e980da8c5968edb51db9b53f957238da00baf2",
+    "distribution/tests/test_status.py": "a15afc559f1a56cfe622dc590cd9662b8539004fc9301f07ad7c4ecc943ce645",
+    "distribution/tests/test_upgrades.py": "c4194c763f942d8087b5bec7f6e1c8fb0e3e1a39e00c1aded354134c195f5759",
+    "distribution/version.py": "cae03cfcdb89fd58682c9ccdb61e660cf0163280ef14f5b71038facb36a50ca7",
+    "docs/commands.md": "0026e8afdf0752aa474289cb73bcf9c78f489f899432b9b8316d2c3c81eeadeb",
+    "docs/features.md": "14bf26e563eef494e9ec34380b36367334b81c51ba76197a8329a377fd206545",
+    "execution/IMPLEMENTATION.md": "191d085094d5995ec8183fc2fa70597bbba7402f0e8d38eaa104e67b63c4f444",
+    "execution/README.md": "0e7059cd472c309402f953aea6aa2871135d65f3ddf580ec28f14ef07b58d981",
+    "execution/REVIEW.md": "efd74a513aaebe655425a17ebe6a312dbb6a610005d3f3100bc0a383c5e28afa",
+    "execution/WORKFLOW.md": "3bb8fbd5e14a46c5caf539bdaf942a2c9bf3d51d8269f3f40c5df50bd725702e",
+    "execution/gates.py": "d2b44769ac599281dee350fe518576283b5023cc3f6088f34579b97f96e4fcf7",
+    "execution/template.json": "e8e8b793a78b1d057118be0034df424ddb426dc40dbc319c9915451217ec80ae",
+    "execution/tests/test_gates.py": "7b05882723fde090ca7b213b32c3017d4a6c4783c402287335087e2304d8b560",
+    "planning/DEBUG.md": "578800d1aadcf1c3071254dc10fff504daea7e0b3bdc0cce9a03f1bcdfc66b92",
+    "planning/DESIGN.md": "e2823098d72d343d6b579fe207fa9a6d475c63e881c197bad2b3fbe6adc7d00f",
+    "planning/DOCUMENTATION.md": "83102cb1e5e2f836cfb17141a6e3366a3c134ce7f68649121a24d50160f1498a",
+    "planning/INTERVIEW.md": "54ccf4d3a1c73e6cea34ab014e70c0d3809ed2dad576fa76bd696c1e9023b658",
+    "planning/ONBOARD.md": "3cdf571804e76e68cc4e445756a95497699894fa9ff05bb55e55c799b69a9867",
+    "planning/README.md": "2cf2094ffa424df066fd2e726d8ed9e95d2e3f3ad2d30f7aa8161168c4f8d078",
+    "planning/RECORDS.md": "2eb5a6bcd781997cc225816691d7a3e9b7615a2091e486e2e11a5e0876434714",
+    "planning/REPLAN.md": "a3da746440ded80ff85e07d6d2bf2c940dd0a2179d611452c27ea3d9a8d87679",
+    "planning/RESEARCH.md": "51bef247c003fa54a92374f1438f1fe1d7b97ffff2f47f1bcabdb0d5c01bd2e7",
+    "planning/WORKFLOW.md": "448316cf2bb84b1a5900d97353e726cdcbccf1203f31a6a95f533b67e00d4f4a",
+    "planning/riff_core/__init__.py": "698509132d0b5b011c0c1e0e991ad6d26c2626a254a8c13b22388653f3cba3e3",
+    "planning/riff_core/config.py": "31a6fe276d00c5ef9a67e552a3ac6d8131bb2c4e88145d526a0cbf68711f8ef8",
+    "planning/riff_core/diagnostic_runner.py": "a4a2bdd868a4030173b69b322327888e3f39e7dc28cf1075ec440c5ab9b7ad9b",
+    "planning/riff_core/diagnostics.py": "95c5a820f35ffbd129ae59e8f0bd673896067ab9150fc7b54b23f6e068ed5ea1",
+    "planning/riff_core/onboarding.py": "ee4c0ef78c2c5931f79692de8c5913b9589a977333602bbdf3b8f2108d1f8ac8",
+    "planning/riff_core/presentation.py": "c5140ee23e7740fdf9ff9c108f511524ef822722fb8b3742f1582b3c05354ecd",
+    "planning/riff_core/progress.py": "a5b7a764a6ec10af22f1ab9c5d67507ebdc437c075b4e1a711aac6251b3b33cf",
+    "planning/riff_core/records.py": "9572a0fda66549a8c1c8c3f351a3d5e9bbcbc3b114af5107738486720e45422c",
+    "planning/riff_core/reports.py": "ec452add91140c7595263c9fff66a0e538eedf301806a390eff48504cd785eb3",
+    "planning/riff_core/storage.py": "bf74faa43785fe034b3c072f847887c0d788cefbc1c50d3b2f708347d14fde92",
+    "planning/templates/debug.json": "e7bf238cd0b722fa1107cecbc8b277f83a785f9a94df12a3511a39ba0d177124",
+    "planning/templates/debug.md": "e85370b1141a90490ede2ab89b27b2daed6bc0ee0a19534a6319c55959c5abfb",
+    "planning/templates/plan.json": "eb385a4217232230587d8de739f089e922e72d591f3d4f8ed4ea97570a7787f0",
+    "planning/templates/plan.md": "75204d744c9649d2a5ed11ed352ff92601bbd4ed9ebd28eea358f713b979fdcf",
+    "planning/templates/project-guide.md": "ea8b7bd5cfdb41ec218e1becc3a2d1aa6cc5e0b052de627e27d0dec36c521764",
+    "planning/templates/project.json": "265e803399d3ed7727dc3b224f7d15fe7d955c57d9befd3b99cd4db996fdab0f",
+    "planning/templates/replan.json": "03e27716e25eecd7da88c93678c4ade1d3db8de75590fcd623d7005725cc7d09",
+    "planning/templates/replan.md": "11d7623a8ff99ee25a291ea824193d349fb3539a5a0e295532a68383e21f2a2e",
+    "planning/templates/research.json": "e7b2f09f27913e0cdc170d7e5dbe5b3460ac41b762094f71e2bb9109107af151",
+    "planning/templates/research.md": "2945cab56d6acda510f391562ca19e4fb3ef2d5b33d6dddca68d44dde1ec2b10",
+    "planning/tests/scenarios.md": "59e2f0e2fd83e712d249e36f6fa0b795bae15bbb03ca143025b7246566829db5",
+    "planning/tests/test_presentation.py": "4cdbe3f1afffddd7240ac943bfc8402d759cd57352ed20f57ef3efe4997d7296",
+    "planning/tests/test_progress.py": "a1d49482097cf30ba026ecddb094ff16f92f7630b3310972df726ee7422068cb",
+    "planning/tests/test_records.py": "9878582c037918c0b88c78807185e72035b53474db34ee09fcc794eb4dd4b521",
+    "planning/tests/test_reports.py": "f5e684a4e76451007e07d228d1bea2027cb66a4d72801f74a522b063828b55df",
+    "planning/tests/test_validate.py": "46f14d94042e929279cfd5f306c87f537602f018f69880fdb52c78795c8f5852",
+    "planning/validate.py": "03bf5f4c53eb89958aef758863469c4b503515c65cca8edf8b6e3aa3b30a33a1",
+    "recovery/README.md": "c9b0874f892bb8c376f0fa2e4e1af86c43124d1b3513fb707301f090a84ef787",
+    "recovery/WORKFLOW.md": "d555360db27f01340506f735d3b874ba88ae5a9be586d072fa39afdc354d12a6",
+    "recovery/state.py": "37620df124d35b6ab15ee4c6f7f27bd3393f61fc2cf21d96e22f91da51b47c5c",
+    "recovery/templates/handoff.md": "01b9e5156ca12d86a1ebfbc9f272c193ba2da6749a2a75143879e2a93c00f89a",
+    "recovery/tests/test_state.py": "86e27cc0fe7b567ab7cb4c0deb3b7ad92434abc526cd93fef41ca2ee88180506",
+    "routing/ADAPTERS.md": "5c8daa118fdbe5485dfe942389b15ad7660db17884e00c7b2520d209b97165b8",
+    "routing/README.md": "c5c11301e644985c04defb7cc364a0d50d9766ffc9d74257db3a9ffa18f6c954",
+    "routing/WORKFLOW.md": "e6441f558770ecc077c250eb9cc0a1ccb5b6cdae05add496a94633fac1777035",
+    "routing/adapters.py": "f31170631e4853655811e85a73e57a78b170e9bf76c66ae726dcbecdf02c81a7",
+    "routing/config.json": "1cbd65c9c6ceab9054276b8a3a31fadac2cbbf18ee990083194656d9b458ad8d",
+    "routing/evaluation-template.json": "4665042254ebbb74b97f1ca63734feafc9099cc1a403ad8833f35f32f7e0a69b",
+    "routing/host.example.json": "09d0827d9cd1348de244b039040528813985f4402eaa84fb0605c1372a03f8c5",
+    "routing/router.py": "6d249843ed1d33579621241a6372b05a75eec96f810ad4fbe4f998ec8dc8b35f",
+    "routing/tests/test_adapters.py": "d06bb3d284c0884dfe1138e906eca93c7155a35054e702e0d6a9c98cd529c6be",
+    "routing/tests/test_router.py": "5a2782e906ea57d07fe09bb87363458edaff8a38ed1e8834f727f98e3cd26bbe",
+    "tools/pilot_features.py": "4026105cb68d9e0f47624b738582e3a838600486f4f1542f762eff412504a02f",
+    "tools/sync_references.py": "01e82fa68dd1f3bc933004ed0c8ba9537aab96212424bf4cc4541a660f9e31e6",
+    "tools/verify_release.py": "bc8446eb4e2030631029904e51db44976916b57e1e8baad5eda08778caf62243"
+  },
+  "behavior_config": {
+    "build_command": null,
+    "test_command": null,
+    "architecture_constraints": [],
+    "domain_invariants": [],
+    "sections": [
+      "problem",
+      "behavior",
+      "contracts"
+    ],
+    "required_checks": [
+      "acceptance",
+      "regression"
+    ],
+    "debug_command_timeout": 60,
+    "debug_total_timeout": 300
+  },
+  "behavior_provenance": {},
+  "route": "critical",
+  "status": "READY",
+  "revision": 1,
+  "source_revision": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+  "author": "/root",
+  "title": "Scoped workflow v3",
+  "outcome": "Authorized work progresses with scoped gates and compact context",
+  "scope": "Riff only; no target project edits",
+  "requirements": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+  ],
+  "unresolved_questions": [],
+  "tasks": [
+    {
+      "id": "T1",
+      "objective": "Scoped evaluator/readiness",
+      "requirements": [
+        "R1",
+        "R2"
+      ],
+      "dependencies": [],
+      "inputs": "Reviewed user proposal and baseline source",
+      "scope": "Sequential Riff checkout changes",
+      "outputs": "Scoped evaluator/readiness",
+      "owner": "/root",
+      "capability": "deep_reasoning",
+      "reviewer": "/root/workflow_reviewer",
+      "verification": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "T2",
+      "objective": "Recovery and candidate evidence",
+      "requirements": [
+        "R3"
+      ],
+      "dependencies": [
+        "T1"
+      ],
+      "inputs": "Reviewed user proposal and baseline source",
+      "scope": "Sequential Riff checkout changes",
+      "outputs": "Recovery and candidate evidence",
+      "owner": "/root",
+      "capability": "deep_reasoning",
+      "reviewer": "/root/workflow_reviewer",
+      "verification": [
+        "C3"
+      ]
+    },
+    {
+      "id": "T3",
+      "objective": "Continuation and review cycles",
+      "requirements": [
+        "R4",
+        "R7"
+      ],
+      "dependencies": [
+        "T2"
+      ],
+      "inputs": "Reviewed user proposal and baseline source",
+      "scope": "Sequential Riff checkout changes",
+      "outputs": "Continuation and review cycles",
+      "owner": "/root",
+      "capability": "deep_reasoning",
+      "reviewer": "/root/workflow_reviewer",
+      "verification": [
+        "C4",
+        "C7"
+      ]
+    },
+    {
+      "id": "T4",
+      "objective": "Context and record helpers",
+      "requirements": [
+        "R5"
+      ],
+      "dependencies": [
+        "T3"
+      ],
+      "inputs": "Reviewed user proposal and baseline source",
+      "scope": "Sequential Riff checkout changes",
+      "outputs": "Context and record helpers",
+      "owner": "/root",
+      "capability": "deep_reasoning",
+      "reviewer": "/root/workflow_reviewer",
+      "verification": [
+        "C5"
+      ]
+    },
+    {
+      "id": "T5",
+      "objective": "Migration and distribution",
+      "requirements": [
+        "R6",
+        "R7"
+      ],
+      "dependencies": [
+        "T4"
+      ],
+      "inputs": "Reviewed user proposal and baseline source",
+      "scope": "Sequential Riff checkout changes",
+      "outputs": "Migration and distribution",
+      "owner": "/root",
+      "capability": "deep_reasoning",
+      "reviewer": "/root/workflow_reviewer",
+      "verification": [
+        "C6",
+        "C7"
+      ]
+    },
+    {
+      "id": "T6",
+      "objective": "Qualification and final integration",
+      "requirements": [
+        "R8"
+      ],
+      "dependencies": [
+        "T5"
+      ],
+      "inputs": "Reviewed user proposal and baseline source",
+      "scope": "Sequential Riff checkout changes",
+      "outputs": "Qualification and final integration",
+      "owner": "/root",
+      "capability": "deep_reasoning",
+      "reviewer": "/root/workflow_reviewer",
+      "verification": [
+        "C8"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "revision": 1,
+      "source_revision": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+      "reviewer": "/root/workflow_reviewer",
+      "independent": true,
+      "verdict": "pass",
+      "evidence": "record-plan-review.json",
+      "authored_digest": "19ab3a0b44f250c78f4187937f455ca07bc367d41c31c74b1078ee031e130839",
+      "config_digest": "14fec9b3c440c53323d1a1159aae19381acfe0605dda41f058d60ca28f8fbaa8",
+      "plan_digest": "a9f1139713186398cd2614c472ab427c30f178546de3a2f0f3a88f435e32efdd"
+    }
+  ],
+  "config_digest": "14fec9b3c440c53323d1a1159aae19381acfe0605dda41f058d60ca28f8fbaa8",
+  "authored_digest": "19ab3a0b44f250c78f4187937f455ca07bc367d41c31c74b1078ee031e130839",
+  "review_history": [
+    {
+      "revision": 1,
+      "source_revision": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+      "reviewer": "/root/workflow_reviewer",
+      "independent": true,
+      "verdict": "pass",
+      "evidence": "plan-review.json",
+      "authored_digest": "19ab3a0b44f250c78f4187937f455ca07bc367d41c31c74b1078ee031e130839",
+      "config_digest": "14fec9b3c440c53323d1a1159aae19381acfe0605dda41f058d60ca28f8fbaa8",
+      "plan_digest": "a9f1139713186398cd2614c472ab427c30f178546de3a2f0f3a88f435e32efdd",
+      "notes": "Original proposal binding record; actual current machine-record review is recorded separately."
+    }
+  ]
+}

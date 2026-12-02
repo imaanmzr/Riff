@@ -87,7 +87,7 @@ def _migration_guidance(plan, path, project, changed, applied):
     if changed and not applied:
         steps.append('Inspect this preview, then run riff migrate TASK --apply; add --manifest PATH to capture explicit source/configuration/authored bindings.')
     if gaps:
-        steps.append('Complete the listed v2 requirements, acceptance checks and evidence gaps without inventing facts. Use riff plan --task TASK to continue planning.')
+        steps.append('Complete the listed v' + str(plan.get('schema_version')) + ' requirements, acceptance checks and evidence gaps without inventing facts. Use riff plan --task TASK to continue planning.')
     steps.append('Obtain a current qualifying review before READY. Migration does not approve the plan or authorize implementation.')
     if execution:
         steps.append('Preserve run/checkpoint records and reconcile their old revision/baseline against the reviewed upgrade before resuming execution.')
@@ -123,16 +123,19 @@ def _bind_upgrade(plan, path, project, manifest):
     plan['authored_digest'] = records.authored_digest(path.parent, plan)
 
 
-def migrate(plan_path, apply=False, project=None, manifest=None):
+def migrate(plan_path, apply=False, project=None, manifest=None, target_schema=None):
     path = Path(plan_path)
     original = path.read_bytes()
     plan = json.loads(original)
     if not isinstance(plan, dict):
         raise ValueError("Plan must be an object")
     schema = plan.get("schema_version", 1)
-    if type(schema) is not int or schema not in (1, 2):
+    if type(schema) is not int or schema not in (1, 2, 3):
         raise ValueError("Unsupported schema_version")
-    if schema == 2:
+    target_schema = target_schema if target_schema is not None else (3 if schema == 3 else 2)
+    if type(target_schema) is not int or target_schema not in (2, 3) or target_schema < schema:
+        raise ValueError('Migration supports explicit upgrades to 2 or 3, never downgrades')
+    if schema == target_schema:
         if manifest is not None:
             raise ValueError('Manifest binding is for legacy upgrades; use reviewed replan to change v2 bindings')
         return {"changed": False, "applied": False, "plan": plan, "backup": None,
@@ -141,9 +144,9 @@ def migrate(plan_path, apply=False, project=None, manifest=None):
     if type(revision) is not int or revision < 0:
         raise ValueError("revision must be a nonnegative integer")
     upgraded = copy.deepcopy(plan)
-    for key, value in new_fields().items():
+    for key, value in new_fields(target_schema).items():
         upgraded.setdefault(key, value)
-    upgraded["schema_version"] = 2
+    upgraded["schema_version"] = target_schema
     upgraded["revision"] = revision + 1
     upgraded["status"] = "DRAFT"
     history = upgraded.setdefault("review_history", [])

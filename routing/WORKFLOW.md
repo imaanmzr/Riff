@@ -1,5 +1,10 @@
 # Routing 0.4
 
+Schema-3 dispatch uses [Scoped workflow](../planning/V3.md)'s shared evaluator.
+Task-specific blockers defer their scope; global failures stop dispatch. Never use
+the flattened diagnostic error list to suppress unrelated eligible tasks. Existing
+model capability floors, budget accounting, attempts and isolation rules remain.
+
 Read planning, execution and recovery instructions. Route only READY authorized
 work. This utility proposes implementation assignments; coordinator invokes the
 host's real tools and handles research/reviewer assignment under the same budgets.

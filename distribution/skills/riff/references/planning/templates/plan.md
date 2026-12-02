@@ -35,6 +35,11 @@ evidence, consequences, owner and the condition that would reopen the decision.
 Preserve superseded decisions and link their replacements.
 
 ## Delivery and acceptance
+For schema 3, classify stage-specific conditions in prerequisites with affected
+task IDs, owner and resolution check. Keep global unknown design in
+unresolved_questions. Declare read/write paths. Tie every architecture component
+to a requirement or invariant; defer optional frameworks and schedulers explicitly.
+
 Use R-* requirement, C-* acceptance-check and T-* task IDs matching JSON. Each task
 states its demonstrable outcome, inputs/revisions, scope, owner/capability,
 dependencies, outputs, acceptance checks, reviewer and integration order.

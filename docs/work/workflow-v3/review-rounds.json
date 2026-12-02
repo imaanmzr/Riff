@@ -1,0 +1,227 @@
+{
+  "reviewer": "/root/workflow_reviewer",
+  "independent": true,
+  "baseline": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+  "saved_at_utc": "2026-12-02T15:01:38.461750+00:00",
+  "rounds": [
+    {
+      "round": 1,
+      "verdict": "changes_required",
+      "findings": [
+        {
+          "id": "WR1-01",
+          "priority": "P1",
+          "subject": "Missing author/integration owner permits own review",
+          "status": "resolved",
+          "resolution": "Required identities, implementer independence checks and negative regressions."
+        },
+        {
+          "id": "WR1-02",
+          "priority": "P1",
+          "subject": "Explicit plan/replan can dispatch with execute continuation",
+          "status": "resolved",
+          "resolution": "Reject inconsistent intent; nested corrective replans retain original execute action."
+        },
+        {
+          "id": "WR1-03",
+          "priority": "P1",
+          "subject": "Applicability revocation falls back to old pass",
+          "status": "resolved",
+          "resolution": "Use shared review rejection/supersession evaluation."
+        },
+        {
+          "id": "WR1-04",
+          "priority": "P2",
+          "subject": "Blocked run reports eligibility inconsistent with dispatch",
+          "status": "resolved",
+          "resolution": "Run status participates in authoritative evaluator eligibility."
+        },
+        {
+          "id": "WR1-05",
+          "priority": "P2",
+          "subject": "Substantive local plan changes lack scoped applicability",
+          "status": "resolved",
+          "resolution": "Added before/after contract applicability; authored-prose carry issue tracked separately in WR3-02."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "verdict": "changes_required",
+      "findings": [
+        {
+          "id": "WR2-01",
+          "priority": "P1",
+          "subject": "Checkpointing new plan permits old task reviews to approve changed spec",
+          "status": "resolved",
+          "resolution": "Task/check/review contract digests and final plan contract bindings; stale contract detection survives new checkpoint."
+        },
+        {
+          "id": "WR2-02",
+          "priority": "P2",
+          "subject": "Recording assessment causes reconciliation to reject its own updated run",
+          "status": "resolved",
+          "resolution": "Reconcile current run against preserved checkpoint before plan/source; public event regression added."
+        },
+        {
+          "id": "WR2-03",
+          "priority": "P2",
+          "subject": "Context packet misses nested applicable instruction files",
+          "status": "resolved",
+          "resolution": "Directory-scope instruction discovery added."
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "verdict": "changes_required",
+      "findings": [
+        {
+          "id": "WR3-01",
+          "priority": "P1",
+          "subject": "Stale narrow contract assessment accepted when another broad assessment passes",
+          "status": "resolved",
+          "location": "planning/riff_core/reconciliation.py:assessed_contract",
+          "reproduction": "Current narrow affected[A] and broad affected[A,B] passes have identical bindings but separate evidence files. Modify narrow evidence after recording. assessed_contract still returns affected[A], qualified true.",
+          "consequence": "Unaffected work can be preserved using an assessment whose evidence is no longer valid.",
+          "resolution_check": "Validate the individual selected assessment and assert broad invalidation or only use the still-valid broad assessment.",
+          "resolution": "Selected assessments now validate their own evidence; qualified carry is installed in the reconciliation proposal before stale-contract checks. Regression cases independently passed."
+        },
+        {
+          "id": "WR3-02",
+          "priority": "P2",
+          "subject": "New qualified prose carry applied after stale-contract invalidation",
+          "status": "resolved",
+          "location": "planning/riff_core/reconciliation.py:reconcile; planning/riff_core/events.py:accept_reconciliation",
+          "reproduction": "Change A objective plus authored plan prose; obtain valid independent contract assessment affected[A]. Before the carry is installed, stale_contracts includes B because full authored_digest changed; B returns to review.",
+          "consequence": "The intended scoped correction still reopens unrelated integrated work and recreates the workflow overhead.",
+          "resolution_check": "Apply qualified carry before stale-contract checks and test full public prose-delta assessment/acceptance preserving B with original evidence subjects.",
+          "resolution": "Selected assessments now validate their own evidence; qualified carry is installed in the reconciliation proposal before stale-contract checks. Regression cases independently passed."
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "verdict": "changes_required",
+      "findings": [
+        {
+          "id": "WR4-01",
+          "priority": "P2",
+          "status": "resolved",
+          "subject": "Narrower continuation invalidates an already integrated dependency outside the new request scope",
+          "location": "planning/riff_core/evaluation.py:authorization scope; planning/riff_core/events.py:initialize_run",
+          "reproduction": "Previously authorized A/B, B integrated, A depends on B. Record a new explicit execute request authorized_task_ids=[A]. B becomes outside recorded authorized scope and blocks A despite preserved unchanged integrated evidence.",
+          "consequence": "Legitimate partial continuation cannot proceed and prior authorization is lost semantically despite retained history.",
+          "resolution_check": "Honor applicable prior authorization for unchanged integrated work, while keeping pending/new work outside current scope blocked. Exercise the public initialize_run event and expect A eligible.",
+          "resolution": "Immutable per-task original authorization plus applicable historical intent retains authority only for unchanged integrated evidence; current scope still blocks pending tasks. Both public event regression cases independently passed."
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "verdict": "pass_focused_recheck",
+      "findings": [],
+      "coverage": [
+        "WR4 historical authorization",
+        "narrow pending scope protection"
+      ],
+      "limitations": "Focused recheck only; final full combined-tree qualification review remains pending."
+    },
+    {
+      "round": 6,
+      "verdict": "changes_required",
+      "findings": [
+        {
+          "id": "WR6-01",
+          "priority": "P1",
+          "subject": "Standalone recovery proposed old checkpoint progress",
+          "status": "resolved",
+          "resolution": "Shared reconciliation adopts context.run progress while retaining old plan/source; direct-utility regression independently passed."
+        },
+        {
+          "id": "WR6-02",
+          "priority": "P2",
+          "location": "planning/riff_core/events.py:process changes projection",
+          "subject": "Record preview repeats unchanged task histories",
+          "status": "resolved",
+          "reproduction": "A pending->running preview includes unrelated B evidence_history before and after; 100KB unrelated historical payload produces ~201KB preview.",
+          "resolution_check": "Return exact path-scoped recursive changes and keep CAS digest bound to full state; assert unrelated history absent.",
+          "resolution": "Recursive JSON-pointer previews omit unchanged histories while full CAS bindings remain; stable check attempt IDs and explicit evidenced same-candidate supersession preserve failure history and keep unrelated failures blocking. All three targeted regressions independently passed."
+        },
+        {
+          "id": "WR6-03",
+          "priority": "P2",
+          "location": "planning/riff_core/events.py:record_check; evaluation.py:bundle_errors",
+          "subject": "Failed same-candidate check cannot be superseded by a resolved successful rerun",
+          "status": "resolved",
+          "reproduction": "Record exit1 then exit0 for the same command/snapshot/contract. Old exit1 remains active and can_integrate remains false. No event archives a resolved failed attempt without changing source.",
+          "resolution_check": "Explicit attempt identity/supersession with resolution evidence retains failure history; unrelated or unresolved failed attempts still block.",
+          "resolution": "Recursive JSON-pointer previews omit unchanged histories while full CAS bindings remain; stable check attempt IDs and explicit evidenced same-candidate supersession preserve failure history and keep unrelated failures blocking. All three targeted regressions independently passed."
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "verdict": "pass_source_review",
+      "findings": [],
+      "coverage": [
+        "spec",
+        "quality",
+        "invariants"
+      ],
+      "limitations": "Final combined-tree integration signoff awaits all final test/parity/package outputs for this source."
+    },
+    {
+      "round": 8,
+      "verdict": "pass",
+      "findings": [],
+      "coverage": [
+        "spec",
+        "quality",
+        "invariants",
+        "integration"
+      ],
+      "candidate_manifest_digest": "sha256:db304dffa1ea171b66a3f4ab7d51bd71670f3c8572d1c7a8bed83f1369a8ca9c",
+      "qualification": "239 tests, five platform skips, parity and whitespace passed; fresh package qualification passed60 commands."
+    }
+  ],
+  "observed_source_sha256": {
+    "planning/riff_core/evaluation.py": "666f482b7094515d1fee1aa00ee0b0990b518506963b1f3df0a6c7c05edda08e",
+    "planning/riff_core/events.py": "4fbd119461cf59c7b9b0ded27f7299bef76c2e08e7211bd80de4ec0a646059f9",
+    "planning/riff_core/reconciliation.py": "76fa6925e3bf35bf6fd0caa7ccba305389960a7f454aedf94774b9b9a41dbbad",
+    "planning/riff_core/context_packet.py": "7faa0ba377b305f7a314c66e2ff88d9b487c6b6328639dd6c4c9f3345ccdbfac"
+  },
+  "checks": [
+    {
+      "command": "python -B -m unittest discover -s planning/tests -p test_v3.py",
+      "exit_code": 0,
+      "tests": 18
+    },
+    {
+      "command": "python -B -m unittest discover -s planning/tests -p test_events.py",
+      "exit_code": 0,
+      "tests": 12
+    },
+    {
+      "command": "python -B -m unittest discover -s recovery/tests -p test_v3_recovery.py",
+      "exit_code": 0,
+      "tests": 7
+    },
+    {
+      "command": "python -B -m unittest discover -s recovery/tests -p test_v3_recovery.py",
+      "exit_code": 0,
+      "tests": 8
+    },
+    {
+      "command": "python -B -m unittest discover -s planning/tests -p test_events.py",
+      "exit_code": 0,
+      "tests": 14
+    },
+    {
+      "command": "Independent targeted EventTests: test_narrower_request_retains_integrated_dependency_authority + test_narrower_request_does_not_authorize_pending_outside_scope",
+      "tests": 2,
+      "exit_code": 0
+    }
+  ],
+  "limitations": "Synthetic test fixtures validate gates, not actual model launches or independently reviewed implementation scenarios. This is a partial implementation review, not final integration approval. All reviewer-started test processes exited."
+}

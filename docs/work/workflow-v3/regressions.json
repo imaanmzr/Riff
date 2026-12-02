@@ -1,0 +1,121 @@
+{
+  "kind": "actual local regression execution",
+  "checks": [
+    {
+      "name": "planning",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "planning/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 34.650782900000195,
+      "tests": 93,
+      "skipped": 0,
+      "evidence": "checks/planning.log"
+    },
+    {
+      "name": "execution",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "execution/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.2817759000026854,
+      "tests": 12,
+      "skipped": 0,
+      "evidence": "checks/execution.log"
+    },
+    {
+      "name": "recovery",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "recovery/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.271274700000504,
+      "tests": 21,
+      "skipped": 1,
+      "evidence": "checks/recovery.log"
+    },
+    {
+      "name": "routing",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "routing/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7546013999999559,
+      "tests": 30,
+      "skipped": 0,
+      "evidence": "checks/routing.log"
+    },
+    {
+      "name": "distribution",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "distribution/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 142.90068469999824,
+      "tests": 83,
+      "skipped": 4,
+      "evidence": "checks/distribution.log"
+    },
+    {
+      "name": "parity",
+      "command": [
+        "python",
+        "-B",
+        "tools/sync_references.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.28031230000124197,
+      "tests": null,
+      "skipped": 0,
+      "evidence": "checks/parity.log"
+    },
+    {
+      "name": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.17219289999775356,
+      "tests": null,
+      "skipped": 0,
+      "evidence": "checks/whitespace.log"
+    }
+  ],
+  "status": "passed",
+  "candidate_manifest_digest": "f14860e6f42e91e9adb1711de4d247b514576d26292e75f3cad602c7a0f18556",
+  "model_usage": null,
+  "cleanup": "All subprocess.run calls completed. No application server launched; browser safety suite handles its own process tree."
+}

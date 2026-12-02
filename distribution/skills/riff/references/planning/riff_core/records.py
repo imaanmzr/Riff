@@ -9,7 +9,7 @@ import re
 from collections import deque
 from pathlib import Path, PurePosixPath
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$")
 HASH = re.compile(r"^[a-f0-9]{64}$")
 MARKER = re.compile(r"<!-- (/?)riff:generated:([a-z]+) -->")
@@ -37,14 +37,23 @@ def simulated(value):
 
 def plan_digest(plan):
     """Bind substantive JSON without circularly binding review records."""
+    if plan.get('schema_version') == 3:
+        return digest({k: v for k, v in plan.items() if k not in
+                       {'reviews', 'status', 'review_history', 'presentation', 'next_action', 'progress', 'updated_at', 'historical_reports'}})
     return digest({k: v for k, v in plan.items() if k not in
                    {"reviews", "status", "review_history", "presentation"}})
 
 
-def new_fields():
-    return dict(schema_version=2, requirement_details=[], acceptance_checks=[],
+def new_fields(schema=2):
+    # Existing callers retain the v2 contract; new-task creation opts into v3.
+    if type(schema) is not int or schema not in (2, 3):
+        raise ValueError('Unsupported schema_version')
+    fields = dict(schema_version=schema, requirement_details=[], acceptance_checks=[],
                 decisions=[], evidence=[], reports=[], reviewed_artifacts=["plan.md"],
                 source_manifest={}, behavior_config={}, behavior_provenance={})
+    if schema == 3:
+        fields.update(prerequisites=[])
+    return fields
 
 
 def relative_file(root, name):
@@ -92,7 +101,7 @@ def _objects(value, label, errors, strict=True):
 
 def graph_errors(plan):
     errors = []
-    tasks = _objects(plan.get("tasks", []), "tasks", errors, plan.get('schema_version', 1) == 2)
+    tasks = _objects(plan.get("tasks", []), "tasks", errors, plan.get('schema_version', 1) in (2, 3))
     if not isinstance(tasks, dict):
         return errors
     graph = {}
@@ -195,7 +204,7 @@ def authored_digest(task_dir, plan):
 def live_errors(plan, context=None):
     if plan.get("schema_version", 1) == 1:
         return []
-    if plan.get("schema_version") != 2:
+    if plan.get("schema_version") not in (2, 3):
         return ["Unsupported schema_version"]
     if not isinstance(context, dict) or not all(k in context for k in ("task_dir", "project", "effective_behavior")):
         return ["Live review inputs unavailable; supply task directory, project and effective behavior"]
@@ -249,6 +258,11 @@ def live_errors(plan, context=None):
 
 def validate(plan, context=None):
     try:
+        if isinstance(plan, dict) and plan.get('schema_version') == 3:
+            from .evaluation import evaluate, structure_errors
+            if plan.get('status') != 'READY':
+                return structure_errors(plan)
+            return evaluate(plan, run=(context or {}).get('run'), context=context)['plan_errors']
         return _validate(plan, context)
     except (ValueError, TypeError, KeyError, AttributeError) as exc:
         return ['Invalid plan record: ' + str(exc)]

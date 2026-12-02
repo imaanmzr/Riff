@@ -15,6 +15,14 @@ def inspect(directory, project):
     plan = records.load(directory / 'plan.json')
     run = records.load(directory / 'run.json') if (directory / 'run.json').exists() else None
     ctx = {'task_dir': directory, 'project': project, 'effective_behavior': config.resolve(project, plan)['behavior']}
+    if plan.get('schema_version') == 3:
+        from riff_core.evaluation import evaluate
+        report = evaluate(plan, run, ctx)
+        current = progress.summarize(directory, plan, run or {}, report, project=project)
+        report.update(next_action=current['next_action'], next_command=current['next_command'], progress=current)
+        report.pop('observed_manifest', None)
+        report.pop('accepted_manifest', None)
+        return plan, run, report
     errors, eligible = [], []
     if run is not None:
         errors = gates.validate(plan, run, ctx)

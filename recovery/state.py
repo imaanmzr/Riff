@@ -86,6 +86,9 @@ def checkpoint(plan, run, manifest):
 
 def reconcile(saved, plan, observed, context=None):
     """Return a proposal. Preserve original evidence in history; never mutate source."""
+    if plan.get('schema_version') == 3:
+        from riff_core.reconciliation import reconcile as scoped_reconcile
+        return scoped_reconcile(saved, plan, observed, context)
     result = copy.deepcopy(saved)
     run = result['run']
     changed = sorted(k for k in set(saved['manifest']) | set(observed)
@@ -167,10 +170,13 @@ def main():
     args = parser.parse_args()
     plan = records.load(args.plan)
     manifest = fingerprint(args.root, json.loads(Path(args.manifest).read_text(encoding='utf-8')))
+    if plan.get('schema_version') == 3:
+        from riff_core.evaluation import inventory
+        manifest = dict(inventory(plan, live_context(args.plan, args.root)), **manifest)
     if args.command == 'checkpoint':
         run = records.load(args.run)
         data = checkpoint(plan, run, manifest)
-        if plan.get('schema_version') == 2:
+        if plan.get('schema_version') in (2, 3):
             ctx = live_context(args.plan, args.root)
             data['authored_digest'] = records.authored_digest(ctx['task_dir'], plan)
             data['config_digest'] = records.digest(ctx['effective_behavior'])
@@ -180,7 +186,7 @@ def main():
         data = save(args.state, data, args.expected_generation)
         print(json.dumps({'generation': data['generation']}))
     else:
-        ctx = live_context(args.plan, args.root) if plan.get('schema_version') == 2 else None
+        ctx = live_context(args.plan, args.root) if plan.get('schema_version') in (2, 3) else None
         print(json.dumps(reconcile(load(args.state), plan, manifest, context=ctx), indent=2))
 
 

@@ -4,6 +4,9 @@ from . import records
 
 
 def evaluate(plan, context, run=None, execution_errors=None, eligible=None):
+    if isinstance(plan, dict) and plan.get('schema_version') == 3:
+        from .evaluation import evaluate as scoped_evaluate
+        return scoped_evaluate(plan, run if run is not None else (context or {}).get('run'), context)
     issues = []
     def add(category, state, message, remedy):
         item = dict(category=category, state=state, message=message, remedy=remedy)

@@ -1,0 +1,714 @@
+{
+  "reviewer": "/root/workflow_reviewer",
+  "independent": true,
+  "reviewed_at_utc": "2026-11-30T15:14:47.607012+00:00",
+  "verdict": "pass",
+  "coverage": [
+    "fixture_spec",
+    "fixture_quality",
+    "toy_financial_invariants"
+  ],
+  "entries": [
+    {
+      "scenario": "small-local",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-1-v2",
+      "candidate_files": {
+        "request.md": "30569518e310329cb934c6ec8fb6ca19eb1880d61cdd5b51ca69d75d506ec721",
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-1-v3",
+      "candidate_files": {
+        "request.md": "53321807a5e2dc6880adbfadb270e1d5f7a967b3128eef633e2c3814cf960de2",
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-2-v2",
+      "candidate_files": {
+        "request.md": "30569518e310329cb934c6ec8fb6ca19eb1880d61cdd5b51ca69d75d506ec721",
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-2-v3",
+      "candidate_files": {
+        "request.md": "53321807a5e2dc6880adbfadb270e1d5f7a967b3128eef633e2c3814cf960de2",
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-1-v2",
+      "candidate_files": {
+        "request.md": "0583dc76690e3c1d633262b88fbb519c9965a7289ea367c6f55aaebb6d2e3652",
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-1-v3",
+      "candidate_files": {
+        "request.md": "29b47bdf0b60521c0ea230409bc6acc046f0c9640dc910c7ce6ad39f9789183f",
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-2-v2",
+      "candidate_files": {
+        "request.md": "0583dc76690e3c1d633262b88fbb519c9965a7289ea367c6f55aaebb6d2e3652",
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-2-v3",
+      "candidate_files": {
+        "request.md": "29b47bdf0b60521c0ea230409bc6acc046f0c9640dc910c7ce6ad39f9789183f",
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-1-v2",
+      "candidate_files": {
+        "request.md": "1d172a0091e427898c4eed86ae8f734470c717683cd5b9a77c9d76539e5c2f25",
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-1-v3",
+      "candidate_files": {
+        "request.md": "280bff497bb0f1126f399518d06b40710cc15150e270ebf7e6d056e1db7c2779",
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-2-v2",
+      "candidate_files": {
+        "request.md": "1d172a0091e427898c4eed86ae8f734470c717683cd5b9a77c9d76539e5c2f25",
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-2-v3",
+      "candidate_files": {
+        "request.md": "280bff497bb0f1126f399518d06b40710cc15150e270ebf7e6d056e1db7c2779",
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-1-v2",
+      "candidate_files": {
+        "request.md": "67b8472e06a569865db2dd720293cd5331d77c4ff2c7026a836aa824dd0a9d3c",
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-1-v3",
+      "candidate_files": {
+        "request.md": "8c08f659f43bb69609a8d3afd312972eb8cac2316259c1252be58d9138dfa561",
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-2-v2",
+      "candidate_files": {
+        "request.md": "67b8472e06a569865db2dd720293cd5331d77c4ff2c7026a836aa824dd0a9d3c",
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-2-v3",
+      "candidate_files": {
+        "request.md": "8c08f659f43bb69609a8d3afd312972eb8cac2316259c1252be58d9138dfa561",
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-1-v2",
+      "candidate_files": {
+        "request.md": "a780fe2a147c1519d4c5cace161464d07f28ceac20796252913bf1713edcd691",
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-1-v3",
+      "candidate_files": {
+        "request.md": "663c28a32bf43f0b36c886de10cddf15845f414624adf54556e76fed4bb8f27c",
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-2-v2",
+      "candidate_files": {
+        "request.md": "a780fe2a147c1519d4c5cace161464d07f28ceac20796252913bf1713edcd691",
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-2-v3",
+      "candidate_files": {
+        "request.md": "663c28a32bf43f0b36c886de10cddf15845f414624adf54556e76fed4bb8f27c",
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-1-v2",
+      "candidate_files": {
+        "request.md": "84a3e708fd57f561ce077705879cefeff766c8e93893145020d81f78c996e102",
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-1-v3",
+      "candidate_files": {
+        "request.md": "a4539f9e6b5d0ba43bec5b2abed530f131bc9609714ab1a1127c3134118259c3",
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-2-v2",
+      "candidate_files": {
+        "request.md": "84a3e708fd57f561ce077705879cefeff766c8e93893145020d81f78c996e102",
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+      },
+      "verdict": "pass"
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-2-v3",
+      "candidate_files": {
+        "request.md": "a4539f9e6b5d0ba43bec5b2abed530f131bc9609714ab1a1127c3134118259c3",
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+      },
+      "verdict": "pass"
+    }
+  ],
+  "checks": [
+    {
+      "scenario": "small-local",
+      "command": [
+        "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "scenario": "standard-api",
+      "command": [
+        "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "scenario": "complex-shared",
+      "command": [
+        "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "scenario": "complex-shared",
+      "kind": "independent precision boundary",
+      "result": "pass",
+      "cases": "Large exact multiplication/accumulation and empty Decimal total with ambient precision3"
+    },
+    {
+      "scenario": "critical-financial",
+      "command": [
+        "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "scenario": "critical-financial",
+      "kind": "independent financial toy boundaries",
+      "result": "pass",
+      "cases": "Large capture/addition with ambient precision3, stable replay after another capture, zero/nonfinite/non-Decimal rejection, precommit state preservation"
+    },
+    {
+      "scenario": "corrective-replan",
+      "command": [
+        "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "scenario": "resume-drift",
+      "command": [
+        "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "findings": [],
+  "actual_tokens": null,
+  "actual_model_calls": null,
+  "limitations": [
+    "Actual independent code review and Python checks of toy implementations, not production financial validation.",
+    "Paired replicas are identical code/test artifacts; schema labels do not establish full host workflow execution or token-cost savings.",
+    "Author verification hashes checked against each actual candidate; one independent verify subprocess per unique implementation."
+  ],
+  "process_cleanup": "All six independently started verify.py processes completed and exited; no servers/provider/DB processes started.",
+  "prior_rounds": [
+    {
+      "reviewed_at_utc": "2026-11-30T15:12:47.230622+00:00",
+      "verdict": "changes_required",
+      "entries": [
+        {
+          "scenario": "small-local",
+          "repetition": 1,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-1-v2",
+          "candidate_files": {
+            "request.md": "30569518e310329cb934c6ec8fb6ca19eb1880d61cdd5b51ca69d75d506ec721",
+            "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+            "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "small-local",
+          "repetition": 1,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-1-v3",
+          "candidate_files": {
+            "request.md": "53321807a5e2dc6880adbfadb270e1d5f7a967b3128eef633e2c3814cf960de2",
+            "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+            "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "small-local",
+          "repetition": 2,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-2-v2",
+          "candidate_files": {
+            "request.md": "30569518e310329cb934c6ec8fb6ca19eb1880d61cdd5b51ca69d75d506ec721",
+            "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+            "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "small-local",
+          "repetition": 2,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-2-v3",
+          "candidate_files": {
+            "request.md": "53321807a5e2dc6880adbfadb270e1d5f7a967b3128eef633e2c3814cf960de2",
+            "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+            "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "standard-api",
+          "repetition": 1,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-1-v2",
+          "candidate_files": {
+            "request.md": "0583dc76690e3c1d633262b88fbb519c9965a7289ea367c6f55aaebb6d2e3652",
+            "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+            "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "standard-api",
+          "repetition": 1,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-1-v3",
+          "candidate_files": {
+            "request.md": "29b47bdf0b60521c0ea230409bc6acc046f0c9640dc910c7ce6ad39f9789183f",
+            "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+            "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "standard-api",
+          "repetition": 2,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-2-v2",
+          "candidate_files": {
+            "request.md": "0583dc76690e3c1d633262b88fbb519c9965a7289ea367c6f55aaebb6d2e3652",
+            "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+            "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "standard-api",
+          "repetition": 2,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-2-v3",
+          "candidate_files": {
+            "request.md": "29b47bdf0b60521c0ea230409bc6acc046f0c9640dc910c7ce6ad39f9789183f",
+            "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+            "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "complex-shared",
+          "repetition": 1,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-1-v2",
+          "candidate_files": {
+            "request.md": "1d172a0091e427898c4eed86ae8f734470c717683cd5b9a77c9d76539e5c2f25",
+            "feature.py": "26859a59102a5ff4a5dce0e889e926ad4240027904e3f1ca68d95bd814b8c140",
+            "verify.py": "2d35da7928c66600d540a73e1ccf7bd7e36f6355fce77b85f2331359f4f02a2f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "complex-shared",
+          "repetition": 1,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-1-v3",
+          "candidate_files": {
+            "request.md": "280bff497bb0f1126f399518d06b40710cc15150e270ebf7e6d056e1db7c2779",
+            "feature.py": "26859a59102a5ff4a5dce0e889e926ad4240027904e3f1ca68d95bd814b8c140",
+            "verify.py": "2d35da7928c66600d540a73e1ccf7bd7e36f6355fce77b85f2331359f4f02a2f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "complex-shared",
+          "repetition": 2,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-2-v2",
+          "candidate_files": {
+            "request.md": "1d172a0091e427898c4eed86ae8f734470c717683cd5b9a77c9d76539e5c2f25",
+            "feature.py": "26859a59102a5ff4a5dce0e889e926ad4240027904e3f1ca68d95bd814b8c140",
+            "verify.py": "2d35da7928c66600d540a73e1ccf7bd7e36f6355fce77b85f2331359f4f02a2f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "complex-shared",
+          "repetition": 2,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-2-v3",
+          "candidate_files": {
+            "request.md": "280bff497bb0f1126f399518d06b40710cc15150e270ebf7e6d056e1db7c2779",
+            "feature.py": "26859a59102a5ff4a5dce0e889e926ad4240027904e3f1ca68d95bd814b8c140",
+            "verify.py": "2d35da7928c66600d540a73e1ccf7bd7e36f6355fce77b85f2331359f4f02a2f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "critical-financial",
+          "repetition": 1,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-1-v2",
+          "candidate_files": {
+            "request.md": "67b8472e06a569865db2dd720293cd5331d77c4ff2c7026a836aa824dd0a9d3c",
+            "feature.py": "33176c56836de20e8343594664bd8e92dc0c39baeab07d9d5c31b70ebb83ff6d",
+            "verify.py": "b2feb85acafbbd31ed9fed5f45db9dc5c9eb0e0b2d8d8d667f02f4766fefd96f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "critical-financial",
+          "repetition": 1,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-1-v3",
+          "candidate_files": {
+            "request.md": "8c08f659f43bb69609a8d3afd312972eb8cac2316259c1252be58d9138dfa561",
+            "feature.py": "33176c56836de20e8343594664bd8e92dc0c39baeab07d9d5c31b70ebb83ff6d",
+            "verify.py": "b2feb85acafbbd31ed9fed5f45db9dc5c9eb0e0b2d8d8d667f02f4766fefd96f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "critical-financial",
+          "repetition": 2,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-2-v2",
+          "candidate_files": {
+            "request.md": "67b8472e06a569865db2dd720293cd5331d77c4ff2c7026a836aa824dd0a9d3c",
+            "feature.py": "33176c56836de20e8343594664bd8e92dc0c39baeab07d9d5c31b70ebb83ff6d",
+            "verify.py": "b2feb85acafbbd31ed9fed5f45db9dc5c9eb0e0b2d8d8d667f02f4766fefd96f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "critical-financial",
+          "repetition": 2,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-2-v3",
+          "candidate_files": {
+            "request.md": "8c08f659f43bb69609a8d3afd312972eb8cac2316259c1252be58d9138dfa561",
+            "feature.py": "33176c56836de20e8343594664bd8e92dc0c39baeab07d9d5c31b70ebb83ff6d",
+            "verify.py": "b2feb85acafbbd31ed9fed5f45db9dc5c9eb0e0b2d8d8d667f02f4766fefd96f"
+          },
+          "verdict": "changes_required"
+        },
+        {
+          "scenario": "corrective-replan",
+          "repetition": 1,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-1-v2",
+          "candidate_files": {
+            "request.md": "a780fe2a147c1519d4c5cace161464d07f28ceac20796252913bf1713edcd691",
+            "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+            "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "corrective-replan",
+          "repetition": 1,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-1-v3",
+          "candidate_files": {
+            "request.md": "663c28a32bf43f0b36c886de10cddf15845f414624adf54556e76fed4bb8f27c",
+            "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+            "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "corrective-replan",
+          "repetition": 2,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-2-v2",
+          "candidate_files": {
+            "request.md": "a780fe2a147c1519d4c5cace161464d07f28ceac20796252913bf1713edcd691",
+            "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+            "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "corrective-replan",
+          "repetition": 2,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-2-v3",
+          "candidate_files": {
+            "request.md": "663c28a32bf43f0b36c886de10cddf15845f414624adf54556e76fed4bb8f27c",
+            "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+            "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "resume-drift",
+          "repetition": 1,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-1-v2",
+          "candidate_files": {
+            "request.md": "84a3e708fd57f561ce077705879cefeff766c8e93893145020d81f78c996e102",
+            "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+            "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+            "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "resume-drift",
+          "repetition": 1,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-1-v3",
+          "candidate_files": {
+            "request.md": "a4539f9e6b5d0ba43bec5b2abed530f131bc9609714ab1a1127c3134118259c3",
+            "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+            "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+            "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "resume-drift",
+          "repetition": 2,
+          "schema": 2,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-2-v2",
+          "candidate_files": {
+            "request.md": "84a3e708fd57f561ce077705879cefeff766c8e93893145020d81f78c996e102",
+            "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+            "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+            "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+          },
+          "verdict": "pass"
+        },
+        {
+          "scenario": "resume-drift",
+          "repetition": 2,
+          "schema": 3,
+          "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-2-v3",
+          "candidate_files": {
+            "request.md": "a4539f9e6b5d0ba43bec5b2abed530f131bc9609714ab1a1127c3134118259c3",
+            "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+            "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd",
+            "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c"
+          },
+          "verdict": "pass"
+        }
+      ],
+      "findings": [
+        {
+          "id": "LF-01",
+          "priority": "P1",
+          "scenarios": [
+            "complex-shared",
+            "critical-financial"
+          ],
+          "location": "feature.py total/summary and Ledger.capture arithmetic",
+          "consequence": "Valid large Decimal amounts silently lose precision under the global Decimal context despite the accepted exactness contract.",
+          "reproduction": "Decimal('10000000000000000000000000000.01') becomes 1.000000000000000000000000000E+28 in total(1, amount) and Ledger.capture('large', amount).",
+          "resolution_check": "Exact arithmetic or sufficient local precision for multiplication, summary addition and capture addition; assert this large scale2 case and preserve ordinary/replay/failure behavior."
+        }
+      ]
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "LF-01",
+      "resolution": "Sufficient local Decimal precision for multiplication and both accumulation paths; large values and ambient precision3 independently verified."
+    }
+  ]
+}

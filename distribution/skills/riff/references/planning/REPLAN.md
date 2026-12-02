@@ -1,5 +1,10 @@
 # Revise a plan without losing its history
 
+Schema 3 follows [Scoped workflow](V3.md): distinguish an explicit replan request
+(stop) from a corrective replan inside authorized execution (resume the original
+action after current gates pass). Preserve original checkpoints for before/after
+applicability; saving a new checkpoint cannot approve old code against new intent.
+
 `riff replan TASK --reason "CHANGE"` prints a prompt. It does not mutate a task,
 invalidate reviews, or resume execution by itself. The invoked agent follows
 [planning](WORKFLOW.md), [execution](../execution/WORKFLOW.md), and

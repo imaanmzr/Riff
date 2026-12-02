@@ -1,0 +1,528 @@
+{
+  "kind": "controlled paired record replays",
+  "runs": 24,
+  "pairs": 12,
+  "status": "passed",
+  "results": [
+    {
+      "scenario": "small-local",
+      "repetition": 1,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 5806,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.05362009999953443
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "ready",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2709,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.10881000000154017
+      }
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 2,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 5806,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.06722109999827808
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "ready",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2709,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.09957430000213208
+      }
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 1,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [],
+        "expected": [],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17604,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.057558699998480733
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "ready",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2918,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.12091150000196649
+      }
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 2,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [],
+        "expected": [],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17604,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.062382700001762714
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "ready",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2918,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.11120069999742555
+      }
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 1,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [
+          "A"
+        ],
+        "expected": [
+          "A"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17460,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.06640680000054999
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A"
+        ],
+        "expected": [
+          "A"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "partial",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2718,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.1411292999982834
+      }
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 2,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [
+          "A"
+        ],
+        "expected": [
+          "A"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17460,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.07350990000122692
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A"
+        ],
+        "expected": [
+          "A"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "partial",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2718,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.13950390000172774
+      }
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 1,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [],
+        "expected": [],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17610,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.13009410000086064
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "B"
+        ],
+        "expected": [
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "partial",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2982,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.1815299000008963
+      }
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 2,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [],
+        "expected": [],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17610,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.08224469999913708
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "B"
+        ],
+        "expected": [
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "partial",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2982,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.15665099999750964
+      }
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 1,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17434,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.08430759999828297
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "ready",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2712,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.1607958000022336
+      }
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 2,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17434,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.07743560000017169
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "ready",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2712,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.2377599999999802
+      }
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 1,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [],
+        "expected": [],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17716,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.21499060000132886
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "B"
+        ],
+        "expected": [
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "partial",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2830,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.3864073999975517
+      }
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 2,
+      "baseline": {
+        "schema_version": 2,
+        "eligible_tasks": [],
+        "expected": [],
+        "acceptance_passed": true,
+        "stage_readiness": null,
+        "context_payload_bytes": 17716,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.17494520000036573
+      },
+      "revised": {
+        "schema_version": 3,
+        "eligible_tasks": [
+          "B"
+        ],
+        "expected": [
+          "B"
+        ],
+        "acceptance_passed": true,
+        "stage_readiness": {
+          "plan": "ready",
+          "implementation": "partial",
+          "integration": "blocked",
+          "activation": "blocked"
+        },
+        "context_payload_bytes": 2830,
+        "provider_tokens": null,
+        "model_calls": null,
+        "model_invocations": "not performed by this record replay",
+        "fixture_scope": "synthetic records, actual evaluator/context execution",
+        "elapsed_seconds": 0.25600520000079996
+      }
+    }
+  ],
+  "acceptance": "All expected scoped eligibility and conservative legacy outcomes matched.",
+  "limitations": [
+    "Synthetic fixture review metadata is not real independent review.",
+    "No provider/model calls or actual tokens measured; context bytes are a proxy.",
+    "The v2 prerequisite cases replay the observed global-question convention, not every possible v2 authoring strategy.",
+    "Agent reasoning quality and real host end-to-end token savings require separate live qualification."
+  ],
+  "cleanup": "All temporary directories closed; no servers or persistent processes started."
+}

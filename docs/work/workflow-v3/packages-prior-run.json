@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "tools/verify_release.py",
+    "--output-dir",
+    "dist/workflow-v3-qualification-20261202"
+  ],
+  "exit_code": 1,
+  "elapsed_seconds": 154.06898910000018,
+  "evidence": "checks/packages.log",
+  "output": "dist/workflow-v3-qualification-20261202"
+}

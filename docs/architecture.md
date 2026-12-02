@@ -1,5 +1,10 @@
 # Architecture
 
+Schema 3 adds a shared evaluator for stage readiness and scoped recovery. Execution,
+routing, inspection and exports consume that projection; v1/v2 remain on their
+legacy paths. Context packets and fixed record events reduce model bookkeeping.
+See the [scoped contract](../planning/V3.md) and [user flow](scoped-workflow.md).
+
 Riff consists of a project skill, a Python CLI, and four workflow modules. The
 agent host supplies model access and tools. Riff supplies instructions, record
 formats, validators, and local inspection utilities.

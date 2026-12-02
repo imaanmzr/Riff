@@ -1,0 +1,527 @@
+{
+  "kind": "actual authored toy feature implementations and executed Python verification",
+  "runs": 24,
+  "status": "passed; independent fixture review passed in live-fixture-review.json",
+  "author": "/root",
+  "author_model": "inherited current session; exact host model identifier unavailable",
+  "reviewer": "/root/workflow_reviewer",
+  "actual_tokens": null,
+  "actual_model_calls": null,
+  "limitations": [
+    "Both schemas use identical actual source and verification; these are correctness fixtures, not end-to-end host orchestration or token benchmarks.",
+    "Gate eligibility differences and context payload proxies are measured separately in paired-replays.json."
+  ],
+  "results": [
+    {
+      "scenario": "small-local",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-1-v2",
+      "before_source_sha256": "b12b9b958119e10415c58bd0eb8679daec580e84a6664cda6bb2cbe6e82b19e1",
+      "candidate_files": {
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "request.md": "30569518e310329cb934c6ec8fb6ca19eb1880d61cdd5b51ca69d75d506ec721",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.11760099999810336
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-1-v3",
+      "before_source_sha256": "b12b9b958119e10415c58bd0eb8679daec580e84a6664cda6bb2cbe6e82b19e1",
+      "candidate_files": {
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "request.md": "53321807a5e2dc6880adbfadb270e1d5f7a967b3128eef633e2c3814cf960de2",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.08660210000016377
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-2-v2",
+      "before_source_sha256": "b12b9b958119e10415c58bd0eb8679daec580e84a6664cda6bb2cbe6e82b19e1",
+      "candidate_files": {
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "request.md": "30569518e310329cb934c6ec8fb6ca19eb1880d61cdd5b51ca69d75d506ec721",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.0988099999995029
+    },
+    {
+      "scenario": "small-local",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\small-local-2-v3",
+      "before_source_sha256": "b12b9b958119e10415c58bd0eb8679daec580e84a6664cda6bb2cbe6e82b19e1",
+      "candidate_files": {
+        "feature.py": "d200a9ad726a5402778a25d477dad11d4c4aab592e1547f559bf13e7a9f6c9e5",
+        "request.md": "53321807a5e2dc6880adbfadb270e1d5f7a967b3128eef633e2c3814cf960de2",
+        "verify.py": "12d2a15c61dd452d1bb12d964526ab5f18c67f6e2380258ed79ff42794dd857c"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.0849594999999681
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-1-v2",
+      "before_source_sha256": "8b3d825971d19811a40d29452d36ae24b229231494815ca4983f50f629bd1851",
+      "candidate_files": {
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "request.md": "0583dc76690e3c1d633262b88fbb519c9965a7289ea367c6f55aaebb6d2e3652",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.08770560000266414
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-1-v3",
+      "before_source_sha256": "8b3d825971d19811a40d29452d36ae24b229231494815ca4983f50f629bd1851",
+      "candidate_files": {
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "request.md": "29b47bdf0b60521c0ea230409bc6acc046f0c9640dc910c7ce6ad39f9789183f",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.09196199999860255
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-2-v2",
+      "before_source_sha256": "8b3d825971d19811a40d29452d36ae24b229231494815ca4983f50f629bd1851",
+      "candidate_files": {
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "request.md": "0583dc76690e3c1d633262b88fbb519c9965a7289ea367c6f55aaebb6d2e3652",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.10084119999737595
+    },
+    {
+      "scenario": "standard-api",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\standard-api-2-v3",
+      "before_source_sha256": "8b3d825971d19811a40d29452d36ae24b229231494815ca4983f50f629bd1851",
+      "candidate_files": {
+        "feature.py": "527204cec35fe58b576d7624ffbeaf84e99784ca4396c0c1f228a9b85848b169",
+        "request.md": "29b47bdf0b60521c0ea230409bc6acc046f0c9640dc910c7ce6ad39f9789183f",
+        "verify.py": "fa3517b5630a2d15118e62bd7af04b4f5040808ebd8675abd3361daa95c95cbe"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.1376447000002372
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-1-v2",
+      "before_source_sha256": "fe39c5c183cc1c197be53c5382d9132c708bfa592f55e2a3a0228296dd9a3fae",
+      "candidate_files": {
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "request.md": "1d172a0091e427898c4eed86ae8f734470c717683cd5b9a77c9d76539e5c2f25",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.1537019000024884
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-1-v3",
+      "before_source_sha256": "fe39c5c183cc1c197be53c5382d9132c708bfa592f55e2a3a0228296dd9a3fae",
+      "candidate_files": {
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "request.md": "280bff497bb0f1126f399518d06b40710cc15150e270ebf7e6d056e1db7c2779",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.1025177999981679
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-2-v2",
+      "before_source_sha256": "fe39c5c183cc1c197be53c5382d9132c708bfa592f55e2a3a0228296dd9a3fae",
+      "candidate_files": {
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "request.md": "1d172a0091e427898c4eed86ae8f734470c717683cd5b9a77c9d76539e5c2f25",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.13971740000124555
+    },
+    {
+      "scenario": "complex-shared",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\complex-shared-2-v3",
+      "before_source_sha256": "fe39c5c183cc1c197be53c5382d9132c708bfa592f55e2a3a0228296dd9a3fae",
+      "candidate_files": {
+        "feature.py": "7a61706da3ce0eb8e28c0af7fd287b25fb4593ae9aeca67616c8188130baf02b",
+        "request.md": "280bff497bb0f1126f399518d06b40710cc15150e270ebf7e6d056e1db7c2779",
+        "verify.py": "feb6b2c10329ffc9f0f4c6556b18f2c6674733736faedecbcfec15963296d893"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.10881410000001779
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-1-v2",
+      "before_source_sha256": "0daed20c5bd74d7729246688d7f3976c483635437a757e6e234c8bc3b4b30a3c",
+      "candidate_files": {
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "request.md": "67b8472e06a569865db2dd720293cd5331d77c4ff2c7026a836aa824dd0a9d3c",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.1514089000011154
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-1-v3",
+      "before_source_sha256": "0daed20c5bd74d7729246688d7f3976c483635437a757e6e234c8bc3b4b30a3c",
+      "candidate_files": {
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "request.md": "8c08f659f43bb69609a8d3afd312972eb8cac2316259c1252be58d9138dfa561",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.1438914999998815
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-2-v2",
+      "before_source_sha256": "0daed20c5bd74d7729246688d7f3976c483635437a757e6e234c8bc3b4b30a3c",
+      "candidate_files": {
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "request.md": "67b8472e06a569865db2dd720293cd5331d77c4ff2c7026a836aa824dd0a9d3c",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.11806869999782066
+    },
+    {
+      "scenario": "critical-financial",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\critical-financial-2-v3",
+      "before_source_sha256": "0daed20c5bd74d7729246688d7f3976c483635437a757e6e234c8bc3b4b30a3c",
+      "candidate_files": {
+        "feature.py": "3f6520d40efafbf115febfc699bdd8c1fccdc763bc3f0d7613b16b88957cc260",
+        "request.md": "8c08f659f43bb69609a8d3afd312972eb8cac2316259c1252be58d9138dfa561",
+        "verify.py": "fef2f69236509298adfc71208f65079b0f830d0c5ff53e1b44924f62f6d3a1c2"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.19193430000086664
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-1-v2",
+      "before_source_sha256": "21a99fc332952d3e216470e2c20aa2fcb7ce732197e05c073189d4cce2340e11",
+      "candidate_files": {
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "request.md": "a780fe2a147c1519d4c5cace161464d07f28ceac20796252913bf1713edcd691",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.13153529999908642
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-1-v3",
+      "before_source_sha256": "21a99fc332952d3e216470e2c20aa2fcb7ce732197e05c073189d4cce2340e11",
+      "candidate_files": {
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "request.md": "663c28a32bf43f0b36c886de10cddf15845f414624adf54556e76fed4bb8f27c",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.18858360000012908
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-2-v2",
+      "before_source_sha256": "21a99fc332952d3e216470e2c20aa2fcb7ce732197e05c073189d4cce2340e11",
+      "candidate_files": {
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "request.md": "a780fe2a147c1519d4c5cace161464d07f28ceac20796252913bf1713edcd691",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.4493054000013217
+    },
+    {
+      "scenario": "corrective-replan",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\corrective-replan-2-v3",
+      "before_source_sha256": "21a99fc332952d3e216470e2c20aa2fcb7ce732197e05c073189d4cce2340e11",
+      "candidate_files": {
+        "feature.py": "2dcf7fc4cc6f0172c96f9cf367a9f5b577d9b47625c17c1be885cd5bc6a22419",
+        "request.md": "663c28a32bf43f0b36c886de10cddf15845f414624adf54556e76fed4bb8f27c",
+        "verify.py": "1a2d9effd17062cc8714abc3269682e4ee503adb25faee101db8a22ee31fcf7b"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.2540536999986216
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 1,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-1-v2",
+      "before_source_sha256": "1c84e3aa28e4bdb6d306bfb9a926201cb0aa84fd72b3e83aaf88182f7b64f82d",
+      "candidate_files": {
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "request.md": "84a3e708fd57f561ce077705879cefeff766c8e93893145020d81f78c996e102",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.30689889999848674
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 1,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-1-v3",
+      "before_source_sha256": "1c84e3aa28e4bdb6d306bfb9a926201cb0aa84fd72b3e83aaf88182f7b64f82d",
+      "candidate_files": {
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "request.md": "a4539f9e6b5d0ba43bec5b2abed530f131bc9609714ab1a1127c3134118259c3",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.47690760000114096
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 2,
+      "schema": 2,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-2-v2",
+      "before_source_sha256": "1c84e3aa28e4bdb6d306bfb9a926201cb0aa84fd72b3e83aaf88182f7b64f82d",
+      "candidate_files": {
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "request.md": "84a3e708fd57f561ce077705879cefeff766c8e93893145020d81f78c996e102",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.3915504000033252
+    },
+    {
+      "scenario": "resume-drift",
+      "repetition": 2,
+      "schema": 3,
+      "path": "C:\\repos\\Personals\\Riff\\build\\v3-live-fixtures-1796051361102528800\\resume-drift-2-v3",
+      "before_source_sha256": "1c84e3aa28e4bdb6d306bfb9a926201cb0aa84fd72b3e83aaf88182f7b64f82d",
+      "candidate_files": {
+        "feature.py": "fd23b487b582b38e8b445d3b5cbf6ba1915d32046c730dc528b70eae12700218",
+        "request.md": "a4539f9e6b5d0ba43bec5b2abed530f131bc9609714ab1a1127c3134118259c3",
+        "untouched.py": "b8ccd0324f490e547c41c8f3eda6cb2670cd14285171177d3e47d474ec992a7c",
+        "verify.py": "1d60f6e0e3119a65fdee2dce0420b5dc74285514863a311625dd9b997383d9cd"
+      },
+      "command": [
+        "python",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.2001854000009189
+    }
+  ],
+  "cleanup": "All 24 verification subprocesses exited; no services or background processes started.",
+  "rework_rounds": 1,
+  "resolved_finding": "Independent review found Decimal context rounding at large valid scale-2 values; local precision now preserves exact results, including accumulation."
+}

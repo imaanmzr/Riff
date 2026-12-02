@@ -38,6 +38,8 @@ def render_markdown(plan, authored, diagnostics, detail='full', diagrams='auto')
              f"- **Next action:** {_plain(diagnostics.get('next_action', plan.get('next_action', 'Inspect the plan and its evidence.')))}", '']
     if plan.get('scope'):
         lines += [f"**Scope:** {_plain(plan['scope'])}", '']
+    if diagnostics.get('stages'):
+        lines += ['**Stage readiness:** ' + '; '.join(k + ': ' + v for k, v in diagnostics['stages'].items()), '']
     current = diagnostics.get('progress')
     if current:
         counts = current['progress']

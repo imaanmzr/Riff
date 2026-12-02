@@ -61,6 +61,12 @@ def main():
         'distribution/skills/riff/references/planning/riff_core/records.py',
         'distribution/skills/riff/references/planning/riff_core/progress.py',
         'distribution/skills/riff/references/planning/riff_core/storage.py',
+        'distribution/skills/riff/references/planning/riff_core/evaluation.py',
+        'distribution/skills/riff/references/planning/riff_core/events.py',
+        'distribution/skills/riff/references/planning/riff_core/context_packet.py',
+        'distribution/skills/riff/references/planning/riff_core/reconciliation.py',
+        'distribution/skills/riff/references/planning/riff_core/projection.py',
+        'distribution/skills/riff/references/planning/V3.md',
         'distribution/skills/riff/references/routing/adapters.py',
         'distribution/skills/riff/references/planning/ONBOARD.md',
         'distribution/skills/riff/references/planning/INTERVIEW.md',
@@ -125,7 +131,8 @@ def main():
                            project, env).stdout.strip()
             if metadata != package_version:
                 raise RuntimeError(kind + ' installed metadata version mismatch')
-            for args in [('new', kind + '-task'), ('show', kind + '-task', '--json'),
+            for args in [('new', kind + '-task', '--schema-version', '3'), ('show', kind + '-task', '--json'),
+                         ('context', kind + '-task', '--operation', 'plan', '--json'),
                          ('status', kind + '-task', '--json'),
                          ('research', 'Inspect the installed workflow'),
                          ('onboard',),

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+    "-B",
+    "C:\\repos\\Personals\\Riff\\tools\\verify_release.py",
+    "--output-dir",
+    "C:\\repos\\Personals\\Riff\\dist\\workflow-v3-qualification-20261202-final"
+  ],
+  "cwd": "C:\\repos\\Personals\\Riff",
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_seconds": 154.64832490000117,
+  "cleanup": "process tree terminated",
+  "stdout_truncated": false,
+  "stderr_truncated": false,
+  "evidence": "checks/packages.log",
+  "output": "dist/workflow-v3-qualification-20261202-final"
+}

@@ -131,6 +131,9 @@ def _command(argv):
 
 
 def summarize(directory, plan, run, evaluation, project=None):
+    if plan.get('schema_version') == 3:
+        from .projection import summarize as scoped_summary
+        return scoped_summary(directory, plan, run, evaluation, project)
     records = run.get('tasks', {})
     if not isinstance(records, dict):
         raise ValueError('Execution tasks must be an object')
@@ -220,7 +223,9 @@ def render(item, details=False, all_tasks=False):
              f"  Evaluated: {evaluation['evaluated_status']}; " + ', '.join(f'{k}={v}' for k, v in evaluation['checks'].items()),
              f"  Progress: {p['integrated']}/{p['total']} integrated (recorded); " + ', '.join(f'{n} {s}' for s, n in p.items() if s not in ('total', 'integrated') and n),
              f"  Plan reviews: {len(review['current'])} current {review['verdicts']}; {len(review['historical'])} historical; {len(review['unbound'])} unbound"]
-    if item['parent']:
+    if item.get('stages'):
+        lines.insert(2, '  Stages: ' + ', '.join(k + '=' + v for k, v in item['stages'].items()))
+    if item.get('parent'):
         lines.append('  Parent: ' + _line(item['parent']))
     interesting = [t for t in item['tasks'] if t['state'] in ('running', 'review', 'blocked')]
     for t in item['tasks']:
@@ -252,7 +257,7 @@ def render(item, details=False, all_tasks=False):
     if not details and len(issues) > 3:
         lines.append(f'  {len(issues) - 3} more gate issues; use --details or riff explain.')
     for prerequisite in item['external_prerequisites']:
-        lines.append('  Prerequisite ' + _line(prerequisite.get('id', 'unknown')) + ': ' + _line(prerequisite.get('requirement', prerequisite.get('status', 'unknown'))))
+        lines.append('  Prerequisite ' + _line(prerequisite.get('id', 'unknown')) + ': ' + _line(prerequisite.get('condition', prerequisite.get('requirement', prerequisite.get('status', 'unknown')))))
     lines.append('  Next: ' + _line(item['next_action']))
     if item['next_command']:
         lines.append('  Command: ' + item['next_command'])

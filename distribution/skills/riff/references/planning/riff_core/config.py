@@ -115,5 +115,11 @@ def context(plan_path, project=None):
     project = Path(project).resolve()
     if not plan_path.is_relative_to(project): raise ValueError('Plan is outside project')
     plan = load(plan_path)
-    return {'task_dir': plan_path.parent, 'project': project,
-            'effective_behavior': resolve(project, plan)['behavior']}
+    result = {'task_dir': plan_path.parent, 'project': project,
+              'effective_behavior': resolve(project, plan)['behavior']}
+    if plan.get('schema_version') == 3:
+        from .records import relative_file
+        run_path = relative_file(project, (plan_path.parent / 'run.json').relative_to(project).as_posix())
+        if run_path.is_file():
+            result['run'] = load(run_path)
+    return result

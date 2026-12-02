@@ -54,6 +54,17 @@ def passed(bundle, revision, author, independent, kinds):
 
 
 def validate(plan, run, context=None):
+    if isinstance(plan, dict) and plan.get('schema_version') == 3:
+        from riff_core.evaluation import evaluate
+        report = evaluate(plan, run, context)
+        errors = list(report['global_errors'])
+        for tid, task in report['task_results'].items():
+            errors.extend(tid + ': ' + e for e in task['blockers'])
+            if task['state'] == 'integrated':
+                errors.extend(tid + ': ' + e for e in task['integration_errors'])
+        if isinstance(run, dict) and run.get('status') == 'complete':
+            errors.extend(report.get('final_errors', []))
+        return list(dict.fromkeys(errors))
     if not isinstance(run, dict): return ['Execution record must be an object']
     try:
         context = execution_context(plan, run, context)
@@ -95,6 +106,11 @@ def validate(plan, run, context=None):
 
 
 def ready(plan, run, context=None):
+    if isinstance(plan, dict) and plan.get('schema_version') == 3:
+        from riff_core.evaluation import evaluate
+        if not isinstance(run, dict) or run.get('status') != 'running':
+            return []
+        return evaluate(plan, run, context)['eligible_tasks']
     if validate(plan, run, context) or run.get('status') != 'running': return []
     records = run['tasks']
     return [t['id'] for t in plan['tasks'] if records[t['id']]['state'] == 'pending'
@@ -109,7 +125,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     try:
         plan, run = load(args.plan), load(args.run)
-        ctx = live_context(args.plan, args.project) if plan.get('schema_version') == 2 else None
+        ctx = live_context(args.plan, args.project) if plan.get('schema_version') in (2, 3) else None
         errors = validate(plan, run, ctx)
         print(json.dumps({'errors': errors, 'eligible_tasks': ready(plan, run, ctx)}, indent=2))
         sys.exit(bool(errors))

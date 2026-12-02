@@ -3,6 +3,12 @@
 The canonical planning instructions are bundled with the installed Riff skill.
 
 ## Scope
+For schema-3 records, [Scoped workflow](V3.md) defines stage readiness, prerequisites,
+context packets and review bindings. Its scoped rules supersede whole-run v2 gates
+below; v1/v2 retain their existing contract. Start from `riff context` and inspect
+the relevant raw sources. Keep global unresolved design questions blocking; later
+prerequisites protect their dependent stages without blocking independent work.
+
 Turn a software request into a reviewable execution plan. Support plan, resume,
 and audit requests. Do not implement the proposed product change, publish
 issues, install dependencies, or modify external systems merely to plan.

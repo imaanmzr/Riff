@@ -1,5 +1,6 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
+  "prerequisites": [],
   "requirement_details": [],
   "acceptance_checks": [],
   "decisions": [],

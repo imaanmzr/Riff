@@ -1,5 +1,12 @@
 # Review changed behavior
 
+For schema 3, use [Scoped workflow](../planning/V3.md)'s stable review/finding IDs,
+contract fingerprints and explicit coverage. Reuse the independent reviewer's own
+accepted baseline and review the delta plus affected callers/evidence. One actual
+review may cover several passes only when it explicitly inspected each required
+scope. Supersession must resolve blocking findings; historical passes never hide
+current rejection. After two unsuccessful rounds, escalate the unresolved issue.
+
 Use at the review stage required by [execution](WORKFLOW.md), or the plan review
 stage in [planning](../planning/WORKFLOW.md). The workflows own authority,
 independence and revision gates. One independent reviewer may perform both passes.

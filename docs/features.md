@@ -1,5 +1,9 @@
 # Readable plans and investigation workflows
 
+See [scoped execution](scoped-workflow.md) for schema-3 stage prerequisites,
+delta recovery, automatic continuation within existing authority, compact context,
+guarded record operations and explicit task upgrades.
+
 Examples on this page use saved task IDs. You choose an ID with
 `riff new retry-bug`, which creates `docs/riff/retry-bug/plan.md` and `plan.json`
 by default. Later commands use `retry-bug` to find that folder. List existing IDs

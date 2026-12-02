@@ -27,6 +27,16 @@ Use `riff status TASK --details` for current task/review progress and the genera
 next action; retain authored specifications without copying stale handoff prose.
 
 ## Select guidance
+For schema-3 tasks, first use `riff context TASK --operation OPERATION` (optional
+`--task-id`) and read [Scoped workflow](references/planning/V3.md) for the current
+operation. Inspect applicable instructions and referenced raw source/evidence.
+Use `riff record` for deterministic binding/transitions instead of calculating
+hashes or copying histories. Existing v1/v2 tasks keep their contract until explicit
+`riff migrate TASK --to 3 --apply`. The shared evaluator owns stage eligibility;
+activation prerequisites do not block independently safe implementation. Preserve
+independent review, capability floors and the original authorized action across
+corrective replanning. Keep standalone plan/replan requests at their stop boundary.
+
 For every action read [Shared questioning](references/planning/INTERVIEW.md).
 Investigate facts and reuse answers, then ask focused rounds in decision-dependency
 order where consequential gaps remain. `elicit TOPIC` or `elicit --task TASK` is

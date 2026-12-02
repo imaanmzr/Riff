@@ -1,0 +1,1325 @@
+running sdist
+running egg_info
+writing riff_workflow.egg-info\PKG-INFO
+writing dependency_links to riff_workflow.egg-info\dependency_links.txt
+writing entry points to riff_workflow.egg-info\entry_points.txt
+writing top-level names to riff_workflow.egg-info\top_level.txt
+reading manifest file 'riff_workflow.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'riff_workflow.egg-info\SOURCES.txt'
+running check
+creating riff_workflow-1.0.0rc1
+creating riff_workflow-1.0.0rc1\.github
+creating riff_workflow-1.0.0rc1\.github\ISSUE_TEMPLATE
+creating riff_workflow-1.0.0rc1\.github\workflows
+creating riff_workflow-1.0.0rc1\distribution
+creating riff_workflow-1.0.0rc1\distribution\assets
+creating riff_workflow-1.0.0rc1\distribution\skills\riff
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\agents
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution\tests
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery\templates
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery\tests
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+creating riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing\tests
+creating riff_workflow-1.0.0rc1\docs
+creating riff_workflow-1.0.0rc1\docs\releases
+creating riff_workflow-1.0.0rc1\docs\work\guidance-depth
+creating riff_workflow-1.0.0rc1\docs\work\planning-clarification
+creating riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+creating riff_workflow-1.0.0rc1\docs\work\release-100-rc1\reports
+creating riff_workflow-1.0.0rc1\docs\work\release-100-rc1\snapshots\revision-2
+creating riff_workflow-1.0.0rc1\docs\work\riff-expansion
+creating riff_workflow-1.0.0rc1\docs\work\riff-settings-directory
+creating riff_workflow-1.0.0rc1\docs\work\status-and-upgrades
+creating riff_workflow-1.0.0rc1\docs\work\workflow-v3
+creating riff_workflow-1.0.0rc1\execution
+creating riff_workflow-1.0.0rc1\execution\tests
+creating riff_workflow-1.0.0rc1\planning
+creating riff_workflow-1.0.0rc1\planning\riff_core
+creating riff_workflow-1.0.0rc1\planning\templates
+creating riff_workflow-1.0.0rc1\planning\tests
+creating riff_workflow-1.0.0rc1\recovery
+creating riff_workflow-1.0.0rc1\recovery\templates
+creating riff_workflow-1.0.0rc1\recovery\tests
+creating riff_workflow-1.0.0rc1\riff_workflow.egg-info
+creating riff_workflow-1.0.0rc1\routing
+creating riff_workflow-1.0.0rc1\routing\tests
+creating riff_workflow-1.0.0rc1\tools
+copying files to riff_workflow-1.0.0rc1...
+copying AGENTS.md -> riff_workflow-1.0.0rc1
+copying CHANGELOG.md -> riff_workflow-1.0.0rc1
+copying CITATION.cff -> riff_workflow-1.0.0rc1
+copying CONTRIBUTING.md -> riff_workflow-1.0.0rc1
+copying LICENSE -> riff_workflow-1.0.0rc1
+copying MANIFEST.in -> riff_workflow-1.0.0rc1
+copying README.md -> riff_workflow-1.0.0rc1
+copying install_cli.py -> riff_workflow-1.0.0rc1
+copying pyproject.toml -> riff_workflow-1.0.0rc1
+copying riff -> riff_workflow-1.0.0rc1
+copying riff.py -> riff_workflow-1.0.0rc1
+copying .github\pull_request_template.md -> riff_workflow-1.0.0rc1\.github
+copying .github\ISSUE_TEMPLATE\bug_report.md -> riff_workflow-1.0.0rc1\.github\ISSUE_TEMPLATE
+copying .github\ISSUE_TEMPLATE\feature_request.md -> riff_workflow-1.0.0rc1\.github\ISSUE_TEMPLATE
+copying .github\workflows\ci.yml -> riff_workflow-1.0.0rc1\.github\workflows
+copying .github\workflows\release.yml -> riff_workflow-1.0.0rc1\.github\workflows
+copying distribution\LICENSE -> riff_workflow-1.0.0rc1\distribution
+copying distribution\__init__.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\commands.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\core.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\git_visibility.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\install.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\riff.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\status_view.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\task_commands.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\version.py -> riff_workflow-1.0.0rc1\distribution
+copying distribution\assets\README.md -> riff_workflow-1.0.0rc1\distribution\assets
+copying distribution\assets\manifest.json -> riff_workflow-1.0.0rc1\distribution\assets
+copying distribution\assets\markdown-it.LICENSE -> riff_workflow-1.0.0rc1\distribution\assets
+copying distribution\assets\markdown-it.min.js -> riff_workflow-1.0.0rc1\distribution\assets
+copying distribution\assets\mermaid.LICENSE -> riff_workflow-1.0.0rc1\distribution\assets
+copying distribution\assets\mermaid.min.js -> riff_workflow-1.0.0rc1\distribution\assets
+copying distribution\skills\riff\LICENSE -> riff_workflow-1.0.0rc1\distribution\skills\riff
+copying distribution\skills\riff\SKILL.md -> riff_workflow-1.0.0rc1\distribution\skills\riff
+copying distribution\skills\riff\agents\openai.yaml -> riff_workflow-1.0.0rc1\distribution\skills\riff\agents
+copying distribution\skills\riff\references\hosts.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references
+copying distribution\skills\riff\references\execution\IMPLEMENTATION.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\README.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\REVIEW.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\WORKFLOW.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\gates.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\template.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\tests\test_gates.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\execution\tests
+copying distribution\skills\riff\references\planning\DEBUG.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\DESIGN.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\DOCUMENTATION.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\INTERVIEW.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\ONBOARD.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\README.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\RECORDS.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\REPLAN.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\RESEARCH.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\V3.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\WORKFLOW.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\validate.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\riff_core\__init__.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\config.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\context_packet.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\diagnostic_runner.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\diagnostics.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\evaluation.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\events.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\onboarding.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\presentation.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\progress.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\projection.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\reconciliation.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\records.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\reports.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\storage.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\templates\debug.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\debug.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\plan.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\plan.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\project-guide.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\project.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\replan.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\replan.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\research.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\research.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\tests\scenarios.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_events.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_presentation.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_progress.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_records.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_reports.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_v3.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_validate.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\v3_fixture.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\recovery\README.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery
+copying distribution\skills\riff\references\recovery\WORKFLOW.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery
+copying distribution\skills\riff\references\recovery\state.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery
+copying distribution\skills\riff\references\recovery\templates\handoff.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery\templates
+copying distribution\skills\riff\references\recovery\tests\test_state.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery\tests
+copying distribution\skills\riff\references\recovery\tests\test_v3_recovery.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\recovery\tests
+copying distribution\skills\riff\references\routing\ADAPTERS.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\README.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\WORKFLOW.md -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\adapters.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\config.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\evaluation-template.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\host.example.json -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\router.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\tests\test_adapters.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing\tests
+copying distribution\skills\riff\references\routing\tests\test_router.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing\tests
+copying distribution\skills\riff\references\routing\tests\test_v3_router.py -> riff_workflow-1.0.0rc1\distribution\skills\riff\references\routing\tests
+copying docs\architecture.md -> riff_workflow-1.0.0rc1\docs
+copying docs\commands.md -> riff_workflow-1.0.0rc1\docs
+copying docs\continuity.md -> riff_workflow-1.0.0rc1\docs
+copying docs\features.md -> riff_workflow-1.0.0rc1\docs
+copying docs\installation.md -> riff_workflow-1.0.0rc1\docs
+copying docs\onboarding.md -> riff_workflow-1.0.0rc1\docs
+copying docs\questioning.md -> riff_workflow-1.0.0rc1\docs
+copying docs\releasing.md -> riff_workflow-1.0.0rc1\docs
+copying docs\scoped-workflow.md -> riff_workflow-1.0.0rc1\docs
+copying docs\releases\1.0.0-rc.1.md -> riff_workflow-1.0.0rc1\docs\releases
+copying docs\work\guidance-depth\evaluation.json -> riff_workflow-1.0.0rc1\docs\work\guidance-depth
+copying docs\work\guidance-depth\instruction-sizes.json -> riff_workflow-1.0.0rc1\docs\work\guidance-depth
+copying docs\work\guidance-depth\plan.md -> riff_workflow-1.0.0rc1\docs\work\guidance-depth
+copying docs\work\guidance-depth\review.json -> riff_workflow-1.0.0rc1\docs\work\guidance-depth
+copying docs\work\planning-clarification\plan.json -> riff_workflow-1.0.0rc1\docs\work\planning-clarification
+copying docs\work\planning-clarification\plan.md -> riff_workflow-1.0.0rc1\docs\work\planning-clarification
+copying docs\work\planning-clarification\review.json -> riff_workflow-1.0.0rc1\docs\work\planning-clarification
+copying docs\work\planning-clarification\run.json -> riff_workflow-1.0.0rc1\docs\work\planning-clarification
+copying docs\work\planning-clarification\verification.json -> riff_workflow-1.0.0rc1\docs\work\planning-clarification
+copying docs\work\release-100-rc1\candidate-manifest.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\plan-revision-2.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\plan.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\plan.md -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\published-release.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\reconciliation-proposal.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\reconciliation.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\recovery-state.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\review.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\run.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\verification.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1
+copying docs\work\release-100-rc1\reports\REPLAN1.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\reports
+copying docs\work\release-100-rc1\reports\REPLAN1.md -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\reports
+copying docs\work\release-100-rc1\snapshots\revision-2\SHA256.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\snapshots\revision-2
+copying docs\work\release-100-rc1\snapshots\revision-2\evidence-references.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\snapshots\revision-2
+copying docs\work\release-100-rc1\snapshots\revision-2\plan.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\snapshots\revision-2
+copying docs\work\release-100-rc1\snapshots\revision-2\plan.md -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\snapshots\revision-2
+copying docs\work\release-100-rc1\snapshots\revision-2\run-observed-at-replan.json -> riff_workflow-1.0.0rc1\docs\work\release-100-rc1\snapshots\revision-2
+copying docs\work\riff-expansion\candidate-manifest.json -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\execution-log.md -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\package-verification.json -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\pilots.json -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\plan.json -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\plan.md -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\regression-results.json -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-expansion\run.json -> riff_workflow-1.0.0rc1\docs\work\riff-expansion
+copying docs\work\riff-settings-directory\plan.json -> riff_workflow-1.0.0rc1\docs\work\riff-settings-directory
+copying docs\work\riff-settings-directory\plan.md -> riff_workflow-1.0.0rc1\docs\work\riff-settings-directory
+copying docs\work\riff-settings-directory\review.json -> riff_workflow-1.0.0rc1\docs\work\riff-settings-directory
+copying docs\work\riff-settings-directory\run.json -> riff_workflow-1.0.0rc1\docs\work\riff-settings-directory
+copying docs\work\riff-settings-directory\verification.json -> riff_workflow-1.0.0rc1\docs\work\riff-settings-directory
+copying docs\work\status-and-upgrades\plan.json -> riff_workflow-1.0.0rc1\docs\work\status-and-upgrades
+copying docs\work\status-and-upgrades\plan.md -> riff_workflow-1.0.0rc1\docs\work\status-and-upgrades
+copying docs\work\status-and-upgrades\review.json -> riff_workflow-1.0.0rc1\docs\work\status-and-upgrades
+copying docs\work\status-and-upgrades\run.json -> riff_workflow-1.0.0rc1\docs\work\status-and-upgrades
+copying docs\work\status-and-upgrades\verification.json -> riff_workflow-1.0.0rc1\docs\work\status-and-upgrades
+copying docs\work\workflow-v3\final-review.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\handoff.md -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\live-fixture-checks-r1.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\live-fixture-checks.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\live-fixture-review.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\live-plan-review.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\packages-prior-run.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\packages.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\paired-replays.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\plan-review.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\plan.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\plan.md -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\regressions.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\review-rounds.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying docs\work\workflow-v3\run.json -> riff_workflow-1.0.0rc1\docs\work\workflow-v3
+copying execution\IMPLEMENTATION.md -> riff_workflow-1.0.0rc1\execution
+copying execution\README.md -> riff_workflow-1.0.0rc1\execution
+copying execution\REVIEW.md -> riff_workflow-1.0.0rc1\execution
+copying execution\WORKFLOW.md -> riff_workflow-1.0.0rc1\execution
+copying execution\gates.py -> riff_workflow-1.0.0rc1\execution
+copying execution\template.json -> riff_workflow-1.0.0rc1\execution
+copying execution\tests\test_gates.py -> riff_workflow-1.0.0rc1\execution\tests
+copying planning\DEBUG.md -> riff_workflow-1.0.0rc1\planning
+copying planning\DESIGN.md -> riff_workflow-1.0.0rc1\planning
+copying planning\DOCUMENTATION.md -> riff_workflow-1.0.0rc1\planning
+copying planning\INTERVIEW.md -> riff_workflow-1.0.0rc1\planning
+copying planning\ONBOARD.md -> riff_workflow-1.0.0rc1\planning
+copying planning\README.md -> riff_workflow-1.0.0rc1\planning
+copying planning\RECORDS.md -> riff_workflow-1.0.0rc1\planning
+copying planning\REPLAN.md -> riff_workflow-1.0.0rc1\planning
+copying planning\RESEARCH.md -> riff_workflow-1.0.0rc1\planning
+copying planning\V3.md -> riff_workflow-1.0.0rc1\planning
+copying planning\WORKFLOW.md -> riff_workflow-1.0.0rc1\planning
+copying planning\validate.py -> riff_workflow-1.0.0rc1\planning
+copying planning\riff_core\__init__.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\config.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\context_packet.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\diagnostic_runner.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\diagnostics.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\evaluation.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\events.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\onboarding.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\presentation.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\progress.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\projection.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\reconciliation.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\records.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\reports.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\riff_core\storage.py -> riff_workflow-1.0.0rc1\planning\riff_core
+copying planning\templates\debug.json -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\debug.md -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\plan.json -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\plan.md -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\project-guide.md -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\project.json -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\replan.json -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\replan.md -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\research.json -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\templates\research.md -> riff_workflow-1.0.0rc1\planning\templates
+copying planning\tests\scenarios.md -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_events.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_presentation.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_progress.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_records.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_reports.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_v3.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\test_validate.py -> riff_workflow-1.0.0rc1\planning\tests
+copying planning\tests\v3_fixture.py -> riff_workflow-1.0.0rc1\planning\tests
+copying recovery\README.md -> riff_workflow-1.0.0rc1\recovery
+copying recovery\WORKFLOW.md -> riff_workflow-1.0.0rc1\recovery
+copying recovery\state.py -> riff_workflow-1.0.0rc1\recovery
+copying recovery\templates\handoff.md -> riff_workflow-1.0.0rc1\recovery\templates
+copying recovery\tests\test_state.py -> riff_workflow-1.0.0rc1\recovery\tests
+copying recovery\tests\test_v3_recovery.py -> riff_workflow-1.0.0rc1\recovery\tests
+copying riff_workflow.egg-info\PKG-INFO -> riff_workflow-1.0.0rc1\riff_workflow.egg-info
+copying riff_workflow.egg-info\SOURCES.txt -> riff_workflow-1.0.0rc1\riff_workflow.egg-info
+copying riff_workflow.egg-info\dependency_links.txt -> riff_workflow-1.0.0rc1\riff_workflow.egg-info
+copying riff_workflow.egg-info\entry_points.txt -> riff_workflow-1.0.0rc1\riff_workflow.egg-info
+copying riff_workflow.egg-info\top_level.txt -> riff_workflow-1.0.0rc1\riff_workflow.egg-info
+copying routing\ADAPTERS.md -> riff_workflow-1.0.0rc1\routing
+copying routing\README.md -> riff_workflow-1.0.0rc1\routing
+copying routing\WORKFLOW.md -> riff_workflow-1.0.0rc1\routing
+copying routing\adapters.py -> riff_workflow-1.0.0rc1\routing
+copying routing\config.json -> riff_workflow-1.0.0rc1\routing
+copying routing\evaluation-template.json -> riff_workflow-1.0.0rc1\routing
+copying routing\host.example.json -> riff_workflow-1.0.0rc1\routing
+copying routing\router.py -> riff_workflow-1.0.0rc1\routing
+copying routing\tests\test_adapters.py -> riff_workflow-1.0.0rc1\routing\tests
+copying routing\tests\test_router.py -> riff_workflow-1.0.0rc1\routing\tests
+copying routing\tests\test_v3_router.py -> riff_workflow-1.0.0rc1\routing\tests
+copying tools\pilot_features.py -> riff_workflow-1.0.0rc1\tools
+copying tools\qualify_v3.py -> riff_workflow-1.0.0rc1\tools
+copying tools\sync_references.py -> riff_workflow-1.0.0rc1\tools
+copying tools\verify_release.py -> riff_workflow-1.0.0rc1\tools
+Writing riff_workflow-1.0.0rc1\setup.cfg
+Creating tar archive
+removing 'riff_workflow-1.0.0rc1' (and everything under it)
+running bdist_wheel
+running build
+running build_py
+creating build\lib\distribution
+copying distribution\commands.py -> build\lib\distribution
+copying distribution\core.py -> build\lib\distribution
+copying distribution\git_visibility.py -> build\lib\distribution
+copying distribution\install.py -> build\lib\distribution
+copying distribution\riff.py -> build\lib\distribution
+copying distribution\status_view.py -> build\lib\distribution
+copying distribution\task_commands.py -> build\lib\distribution
+copying distribution\version.py -> build\lib\distribution
+copying distribution\__init__.py -> build\lib\distribution
+running egg_info
+writing riff_workflow.egg-info\PKG-INFO
+writing dependency_links to riff_workflow.egg-info\dependency_links.txt
+writing entry points to riff_workflow.egg-info\entry_points.txt
+writing top-level names to riff_workflow.egg-info\top_level.txt
+reading manifest file 'riff_workflow.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+adding license file 'LICENSE'
+writing manifest file 'riff_workflow.egg-info\SOURCES.txt'
+copying distribution\LICENSE -> build\lib\distribution
+creating build\lib\distribution\assets
+copying distribution\assets\README.md -> build\lib\distribution\assets
+copying distribution\assets\manifest.json -> build\lib\distribution\assets
+copying distribution\assets\markdown-it.LICENSE -> build\lib\distribution\assets
+copying distribution\assets\markdown-it.min.js -> build\lib\distribution\assets
+copying distribution\assets\mermaid.LICENSE -> build\lib\distribution\assets
+copying distribution\assets\mermaid.min.js -> build\lib\distribution\assets
+creating build\lib\distribution\skills\riff
+copying distribution\skills\riff\LICENSE -> build\lib\distribution\skills\riff
+copying distribution\skills\riff\SKILL.md -> build\lib\distribution\skills\riff
+creating build\lib\distribution\skills\riff\agents
+copying distribution\skills\riff\agents\openai.yaml -> build\lib\distribution\skills\riff\agents
+creating build\lib\distribution\skills\riff\references
+copying distribution\skills\riff\references\hosts.md -> build\lib\distribution\skills\riff\references
+creating build\lib\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\IMPLEMENTATION.md -> build\lib\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\README.md -> build\lib\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\REVIEW.md -> build\lib\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\WORKFLOW.md -> build\lib\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\gates.py -> build\lib\distribution\skills\riff\references\execution
+copying distribution\skills\riff\references\execution\template.json -> build\lib\distribution\skills\riff\references\execution
+creating build\lib\distribution\skills\riff\references\execution\tests
+copying distribution\skills\riff\references\execution\tests\test_gates.py -> build\lib\distribution\skills\riff\references\execution\tests
+creating build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\DEBUG.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\DESIGN.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\DOCUMENTATION.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\INTERVIEW.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\ONBOARD.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\README.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\RECORDS.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\REPLAN.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\RESEARCH.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\V3.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\WORKFLOW.md -> build\lib\distribution\skills\riff\references\planning
+copying distribution\skills\riff\references\planning\validate.py -> build\lib\distribution\skills\riff\references\planning
+creating build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\__init__.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\config.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\context_packet.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\diagnostic_runner.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\diagnostics.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\evaluation.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\events.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\onboarding.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\presentation.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\progress.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\projection.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\reconciliation.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\records.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\reports.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+copying distribution\skills\riff\references\planning\riff_core\storage.py -> build\lib\distribution\skills\riff\references\planning\riff_core
+creating build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\debug.json -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\debug.md -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\plan.json -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\plan.md -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\project-guide.md -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\project.json -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\replan.json -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\replan.md -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\research.json -> build\lib\distribution\skills\riff\references\planning\templates
+copying distribution\skills\riff\references\planning\templates\research.md -> build\lib\distribution\skills\riff\references\planning\templates
+creating build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\scenarios.md -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_events.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_presentation.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_progress.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_records.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_reports.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_v3.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\test_validate.py -> build\lib\distribution\skills\riff\references\planning\tests
+copying distribution\skills\riff\references\planning\tests\v3_fixture.py -> build\lib\distribution\skills\riff\references\planning\tests
+creating build\lib\distribution\skills\riff\references\recovery
+copying distribution\skills\riff\references\recovery\README.md -> build\lib\distribution\skills\riff\references\recovery
+copying distribution\skills\riff\references\recovery\WORKFLOW.md -> build\lib\distribution\skills\riff\references\recovery
+copying distribution\skills\riff\references\recovery\state.py -> build\lib\distribution\skills\riff\references\recovery
+creating build\lib\distribution\skills\riff\references\recovery\templates
+copying distribution\skills\riff\references\recovery\templates\handoff.md -> build\lib\distribution\skills\riff\references\recovery\templates
+creating build\lib\distribution\skills\riff\references\recovery\tests
+copying distribution\skills\riff\references\recovery\tests\test_state.py -> build\lib\distribution\skills\riff\references\recovery\tests
+copying distribution\skills\riff\references\recovery\tests\test_v3_recovery.py -> build\lib\distribution\skills\riff\references\recovery\tests
+creating build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\ADAPTERS.md -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\README.md -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\WORKFLOW.md -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\adapters.py -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\config.json -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\evaluation-template.json -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\host.example.json -> build\lib\distribution\skills\riff\references\routing
+copying distribution\skills\riff\references\routing\router.py -> build\lib\distribution\skills\riff\references\routing
+creating build\lib\distribution\skills\riff\references\routing\tests
+copying distribution\skills\riff\references\routing\tests\test_adapters.py -> build\lib\distribution\skills\riff\references\routing\tests
+copying distribution\skills\riff\references\routing\tests\test_router.py -> build\lib\distribution\skills\riff\references\routing\tests
+copying distribution\skills\riff\references\routing\tests\test_v3_router.py -> build\lib\distribution\skills\riff\references\routing\tests
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\distribution
+creating build\bdist.win-amd64\wheel\distribution\assets
+copying build\lib\distribution\assets\manifest.json -> build\bdist.win-amd64\wheel\.\distribution\assets
+copying build\lib\distribution\assets\markdown-it.LICENSE -> build\bdist.win-amd64\wheel\.\distribution\assets
+copying build\lib\distribution\assets\markdown-it.min.js -> build\bdist.win-amd64\wheel\.\distribution\assets
+copying build\lib\distribution\assets\mermaid.LICENSE -> build\bdist.win-amd64\wheel\.\distribution\assets
+copying build\lib\distribution\assets\mermaid.min.js -> build\bdist.win-amd64\wheel\.\distribution\assets
+copying build\lib\distribution\assets\README.md -> build\bdist.win-amd64\wheel\.\distribution\assets
+copying build\lib\distribution\commands.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\core.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\git_visibility.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\install.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\LICENSE -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\riff.py -> build\bdist.win-amd64\wheel\.\distribution
+creating build\bdist.win-amd64\wheel\distribution\skills
+creating build\bdist.win-amd64\wheel\distribution\skills\riff
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\agents
+copying build\lib\distribution\skills\riff\agents\openai.yaml -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\agents
+copying build\lib\distribution\skills\riff\LICENSE -> build\bdist.win-amd64\wheel\.\distribution\skills\riff
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\execution
+copying build\lib\distribution\skills\riff\references\execution\gates.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution
+copying build\lib\distribution\skills\riff\references\execution\IMPLEMENTATION.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution
+copying build\lib\distribution\skills\riff\references\execution\README.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution
+copying build\lib\distribution\skills\riff\references\execution\REVIEW.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution
+copying build\lib\distribution\skills\riff\references\execution\template.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\execution\tests
+copying build\lib\distribution\skills\riff\references\execution\tests\test_gates.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution\tests
+copying build\lib\distribution\skills\riff\references\execution\WORKFLOW.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\execution
+copying build\lib\distribution\skills\riff\references\hosts.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\DEBUG.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\DESIGN.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\DOCUMENTATION.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\INTERVIEW.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\ONBOARD.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\README.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\RECORDS.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\REPLAN.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\RESEARCH.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\config.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\context_packet.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\diagnostics.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\diagnostic_runner.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\evaluation.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\events.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\onboarding.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\presentation.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\progress.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\projection.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\reconciliation.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\records.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\reports.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\storage.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+copying build\lib\distribution\skills\riff\references\planning\riff_core\__init__.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\riff_core
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\debug.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\debug.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\plan.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\plan.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\project-guide.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\project.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\replan.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\replan.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\research.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+copying build\lib\distribution\skills\riff\references\planning\templates\research.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\templates
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\scenarios.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_events.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_presentation.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_progress.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_records.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_reports.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_v3.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\test_validate.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\tests\v3_fixture.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning\tests
+copying build\lib\distribution\skills\riff\references\planning\V3.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\validate.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+copying build\lib\distribution\skills\riff\references\planning\WORKFLOW.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\planning
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\recovery
+copying build\lib\distribution\skills\riff\references\recovery\README.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\recovery
+copying build\lib\distribution\skills\riff\references\recovery\state.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\recovery
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\recovery\templates
+copying build\lib\distribution\skills\riff\references\recovery\templates\handoff.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\recovery\templates
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\recovery\tests
+copying build\lib\distribution\skills\riff\references\recovery\tests\test_state.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\recovery\tests
+copying build\lib\distribution\skills\riff\references\recovery\tests\test_v3_recovery.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\recovery\tests
+copying build\lib\distribution\skills\riff\references\recovery\WORKFLOW.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\recovery
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\ADAPTERS.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\adapters.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\config.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\evaluation-template.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\host.example.json -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\README.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\references\routing\router.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+creating build\bdist.win-amd64\wheel\distribution\skills\riff\references\routing\tests
+copying build\lib\distribution\skills\riff\references\routing\tests\test_adapters.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing\tests
+copying build\lib\distribution\skills\riff\references\routing\tests\test_router.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing\tests
+copying build\lib\distribution\skills\riff\references\routing\tests\test_v3_router.py -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing\tests
+copying build\lib\distribution\skills\riff\references\routing\WORKFLOW.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff\references\routing
+copying build\lib\distribution\skills\riff\SKILL.md -> build\bdist.win-amd64\wheel\.\distribution\skills\riff
+copying build\lib\distribution\status_view.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\task_commands.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\version.py -> build\bdist.win-amd64\wheel\.\distribution
+copying build\lib\distribution\__init__.py -> build\bdist.win-amd64\wheel\.\distribution
+running install_egg_info
+Copying riff_workflow.egg-info to build\bdist.win-amd64\wheel\.\riff_workflow-1.0.0rc1-py3.13.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\riff_workflow-1.0.0rc1.dist-info\WHEEL
+creating 'C:\\repos\\Personals\\Riff\\dist\\workflow-v3-qualification-20261202-final\\.tmp-tbd5iqqx\\riff_workflow-1.0.0rc1-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'distribution/LICENSE'
+adding 'distribution/__init__.py'
+adding 'distribution/commands.py'
+adding 'distribution/core.py'
+adding 'distribution/git_visibility.py'
+adding 'distribution/install.py'
+adding 'distribution/riff.py'
+adding 'distribution/status_view.py'
+adding 'distribution/task_commands.py'
+adding 'distribution/version.py'
+adding 'distribution/assets/README.md'
+adding 'distribution/assets/manifest.json'
+adding 'distribution/assets/markdown-it.LICENSE'
+adding 'distribution/assets/markdown-it.min.js'
+adding 'distribution/assets/mermaid.LICENSE'
+adding 'distribution/assets/mermaid.min.js'
+adding 'distribution/skills/riff/LICENSE'
+adding 'distribution/skills/riff/SKILL.md'
+adding 'distribution/skills/riff/agents/openai.yaml'
+adding 'distribution/skills/riff/references/hosts.md'
+adding 'distribution/skills/riff/references/execution/IMPLEMENTATION.md'
+adding 'distribution/skills/riff/references/execution/README.md'
+adding 'distribution/skills/riff/references/execution/REVIEW.md'
+adding 'distribution/skills/riff/references/execution/WORKFLOW.md'
+adding 'distribution/skills/riff/references/execution/gates.py'
+adding 'distribution/skills/riff/references/execution/template.json'
+adding 'distribution/skills/riff/references/execution/tests/test_gates.py'
+adding 'distribution/skills/riff/references/planning/DEBUG.md'
+adding 'distribution/skills/riff/references/planning/DESIGN.md'
+adding 'distribution/skills/riff/references/planning/DOCUMENTATION.md'
+adding 'distribution/skills/riff/references/planning/INTERVIEW.md'
+adding 'distribution/skills/riff/references/planning/ONBOARD.md'
+adding 'distribution/skills/riff/references/planning/README.md'
+adding 'distribution/skills/riff/references/planning/RECORDS.md'
+adding 'distribution/skills/riff/references/planning/REPLAN.md'
+adding 'distribution/skills/riff/references/planning/RESEARCH.md'
+adding 'distribution/skills/riff/references/planning/V3.md'
+adding 'distribution/skills/riff/references/planning/WORKFLOW.md'
+adding 'distribution/skills/riff/references/planning/validate.py'
+adding 'distribution/skills/riff/references/planning/riff_core/__init__.py'
+adding 'distribution/skills/riff/references/planning/riff_core/config.py'
+adding 'distribution/skills/riff/references/planning/riff_core/context_packet.py'
+adding 'distribution/skills/riff/references/planning/riff_core/diagnostic_runner.py'
+adding 'distribution/skills/riff/references/planning/riff_core/diagnostics.py'
+adding 'distribution/skills/riff/references/planning/riff_core/evaluation.py'
+adding 'distribution/skills/riff/references/planning/riff_core/events.py'
+adding 'distribution/skills/riff/references/planning/riff_core/onboarding.py'
+adding 'distribution/skills/riff/references/planning/riff_core/presentation.py'
+adding 'distribution/skills/riff/references/planning/riff_core/progress.py'
+adding 'distribution/skills/riff/references/planning/riff_core/projection.py'
+adding 'distribution/skills/riff/references/planning/riff_core/reconciliation.py'
+adding 'distribution/skills/riff/references/planning/riff_core/records.py'
+adding 'distribution/skills/riff/references/planning/riff_core/reports.py'
+adding 'distribution/skills/riff/references/planning/riff_core/storage.py'
+adding 'distribution/skills/riff/references/planning/templates/debug.json'
+adding 'distribution/skills/riff/references/planning/templates/debug.md'
+adding 'distribution/skills/riff/references/planning/templates/plan.json'
+adding 'distribution/skills/riff/references/planning/templates/plan.md'
+adding 'distribution/skills/riff/references/planning/templates/project-guide.md'
+adding 'distribution/skills/riff/references/planning/templates/project.json'
+adding 'distribution/skills/riff/references/planning/templates/replan.json'
+adding 'distribution/skills/riff/references/planning/templates/replan.md'
+adding 'distribution/skills/riff/references/planning/templates/research.json'
+adding 'distribution/skills/riff/references/planning/templates/research.md'
+adding 'distribution/skills/riff/references/planning/tests/scenarios.md'
+adding 'distribution/skills/riff/references/planning/tests/test_events.py'
+adding 'distribution/skills/riff/references/planning/tests/test_presentation.py'
+adding 'distribution/skills/riff/references/planning/tests/test_progress.py'
+adding 'distribution/skills/riff/references/planning/tests/test_records.py'
+adding 'distribution/skills/riff/references/planning/tests/test_reports.py'
+adding 'distribution/skills/riff/references/planning/tests/test_v3.py'
+adding 'distribution/skills/riff/references/planning/tests/test_validate.py'
+adding 'distribution/skills/riff/references/planning/tests/v3_fixture.py'
+adding 'distribution/skills/riff/references/recovery/README.md'
+adding 'distribution/skills/riff/references/recovery/WORKFLOW.md'
+adding 'distribution/skills/riff/references/recovery/state.py'
+adding 'distribution/skills/riff/references/recovery/templates/handoff.md'
+adding 'distribution/skills/riff/references/recovery/tests/test_state.py'
+adding 'distribution/skills/riff/references/recovery/tests/test_v3_recovery.py'
+adding 'distribution/skills/riff/references/routing/ADAPTERS.md'
+adding 'distribution/skills/riff/references/routing/README.md'
+adding 'distribution/skills/riff/references/routing/WORKFLOW.md'
+adding 'distribution/skills/riff/references/routing/adapters.py'
+adding 'distribution/skills/riff/references/routing/config.json'
+adding 'distribution/skills/riff/references/routing/evaluation-template.json'
+adding 'distribution/skills/riff/references/routing/host.example.json'
+adding 'distribution/skills/riff/references/routing/router.py'
+adding 'distribution/skills/riff/references/routing/tests/test_adapters.py'
+adding 'distribution/skills/riff/references/routing/tests/test_router.py'
+adding 'distribution/skills/riff/references/routing/tests/test_v3_router.py'
+adding 'riff_workflow-1.0.0rc1.dist-info/licenses/LICENSE'
+adding 'riff_workflow-1.0.0rc1.dist-info/METADATA'
+adding 'riff_workflow-1.0.0rc1.dist-info/WHEEL'
+adding 'riff_workflow-1.0.0rc1.dist-info/entry_points.txt'
+adding 'riff_workflow-1.0.0rc1.dist-info/top_level.txt'
+adding 'riff_workflow-1.0.0rc1.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Release archives and fresh installations verified: C:\repos\Personals\Riff\dist\workflow-v3-qualification-20261202-final
+C:\repos\Personals\Riff\build\build-tools\setuptools\config\_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  corresp(dist, value, root_dir)
+C:\repos\Personals\Riff\build\build-tools\setuptools\config\_apply_pyprojecttoml.py:55: SetuptoolsDeprecationWarning: 'tool.setuptools.license-files' is deprecated in favor of 'project.license-files' (available on setuptools>=77.0.0).
+!!
+
+        ********************************************************************************
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license-files for details.
+        ********************************************************************************
+
+!!
+  _apply_tool_table(dist, config, filename)
+warning: no files found matching '*.json' under directory 'recovery'
+warning: no previously-included files matching '*.pyc' found anywhere in distribution
+no previously-included directories found matching 'distribution\skills\riff\references\planning\__pycache__'
+C:\repos\Personals\Riff\build\build-tools\setuptools\config\_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+!!
+
+        ********************************************************************************
+        Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  corresp(dist, value, root_dir)
+C:\repos\Personals\Riff\build\build-tools\setuptools\config\_apply_pyprojecttoml.py:55: SetuptoolsDeprecationWarning: 'tool.setuptools.license-files' is deprecated in favor of 'project.license-files' (available on setuptools>=77.0.0).
+!!
+
+        ********************************************************************************
+
+        By 2027-Feb-18, you need to update your project and remove deprecated calls
+        or your builds will no longer be supported.
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license-files for details.
+        ********************************************************************************
+
+!!
+  _apply_tool_table(dist, config, filename)
+warning: no files found matching '*.json' under directory 'recovery'
+warning: no previously-included files matching '*.pyc' found anywhere in distribution
+no previously-included directories found matching 'distribution\skills\riff\references\planning\__pycache__'
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.assets' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.assets' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.assets' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.assets' to be distributed and are
+        already explicitly excluding 'distribution.assets' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.agents' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.agents' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.agents' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.agents' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.agents' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.execution' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.execution' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.execution' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.execution' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.execution' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.execution.tests' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.execution.tests' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.execution.tests' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.execution.tests' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.execution.tests' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.planning' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.planning' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.planning' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.planning' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.planning' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.planning.riff_core' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.planning.riff_core' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.planning.riff_core' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.planning.riff_core' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.planning.riff_core' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.planning.templates' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.planning.templates' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.planning.templates' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.planning.templates' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.planning.templates' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.planning.tests' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.planning.tests' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.planning.tests' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.planning.tests' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.planning.tests' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.recovery' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.recovery' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.recovery' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.recovery' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.recovery' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.recovery.templates' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.recovery.templates' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.recovery.templates' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.recovery.templates' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.recovery.templates' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.recovery.tests' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.recovery.tests' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.recovery.tests' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.recovery.tests' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.recovery.tests' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.routing' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.routing' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.routing' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.routing' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.routing' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+C:\repos\Personals\Riff\build\build-tools\setuptools\command\build_py.py:215: _Warning: Package 'distribution.skills.riff.references.routing.tests' is absent from the `packages` configuration.
+!!
+
+        ********************************************************************************
+        ############################
+        # Package would be ignored #
+        ############################
+        Python recognizes 'distribution.skills.riff.references.routing.tests' as an importable package[^1],
+        but it is absent from setuptools' `packages` configuration.
+
+        This leads to an ambiguous overall configuration. If you want to distribute this
+        package, please make sure that 'distribution.skills.riff.references.routing.tests' is explicitly added
+        to the `packages` configuration field.
+
+        Alternatively, you can also rely on setuptools' discovery methods
+        (for example by using `find_namespace_packages(...)`/`find_namespace:`
+        instead of `find_packages(...)`/`find:`).
+
+        You can read more about "package discovery" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+        If you don't want 'distribution.skills.riff.references.routing.tests' to be distributed and are
+        already explicitly excluding 'distribution.skills.riff.references.routing.tests' via
+        `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+        you can try to use `exclude_package_data`, or `include-package-data=False` in
+        combination with a more fine grained `package-data` configuration.
+
+        You can read more about "package data files" on setuptools documentation page:
+
+        - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+        [^1]: For Python, any directory (with suitable naming) can be imported,
+              even if it does not contain any `.py` files.
+              On the other hand, currently there is no concept of package data
+              directory, all directories are treated like packages.
+        ********************************************************************************
+
+!!
+  check.warn(importable)
+warning: build_py: byte-compiling is disabled, skipping.
+
+warning: install_lib: byte-compiling is disabled, skipping.
+

@@ -114,6 +114,11 @@ $riff Resume the task at docs/riff/retry-fix/.
 ```
 
 ## What Riff provides
+Schema-3 tasks separate implementation, integration and activation prerequisites.
+Scoped recovery preserves reviewed unaffected evidence; compact context and guarded
+record helpers reduce repeated bookkeeping. Existing tasks require explicit upgrade.
+See [scoped execution and compatibility](docs/scoped-workflow.md).
+
 Riff asks focused questions when important decisions remain and reuses earlier
 answers. Use `riff elicit "topic"` for an interview, or add `--elicit` and optional
 `--focus "subproblem"` to an agent action. Natural-language deep requests still work.

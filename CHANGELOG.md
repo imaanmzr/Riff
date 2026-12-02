@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Add schema-3 stage prerequisites, shared scoped evaluation/recovery, behavior-bound
+  execution evidence, preserved execution intent and bounded failed review rounds.
+- Add compact `context` and preview/apply `record` helpers, stage/task `check`, and
+  explicit `migrate --to 3`; existing v1/v2 tasks retain their current contract.
+- Preserve independent review coverage and capability floors while reusing unchanged
+  evidence by verified applicability. Installation updates never migrate task records.
+
 - Add standalone `elicit` and composable `--elicit`/`--focus` options for agent
   actions, with request-scoped lifecycle and unchanged readiness gates.
 

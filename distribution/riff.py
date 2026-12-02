@@ -123,6 +123,8 @@ def build_parser():
         if action in ('new', 'prompt', 'validate', 'route'):
             command.add_argument('task', help='Task ID, such as partial-refunds')
         if action == 'new':
+            command.add_argument('--schema-version', type=int, choices=(2, 3), default=3,
+                                 help='Task record contract (schema 3 enables scoped workflow)')
             command.add_argument('--title', help='Human-readable task title')
             command.add_argument('--route', choices=['small', 'standard', 'complex', 'critical'], default='standard')
             command.add_argument('--profile', help='Workflow profile (default: project setting or feature)')
@@ -179,10 +181,28 @@ def build_parser():
         if action == 'render': command.add_argument('--format', choices=['markdown', 'html'], default='markdown')
         if action == 'diff': command.add_argument('--against', required=True)
         if action == 'migrate':
+            command.add_argument('--to', dest='target_schema', type=int, choices=(2, 3),
+                                 help='Explicit target contract; existing v2 tasks are never upgraded implicitly')
             command.add_argument('--apply', action='store_true')
             command.add_argument('--manifest', help='Optional JSON array of project-relative source files to bind during a legacy upgrade')
         if action in ('checkpoint', 'reconcile'): command.add_argument('--manifest', required=True)
         if action == 'checkpoint': command.add_argument('--expected-generation', required=True, type=nonnegative)
+        if action == 'check':
+            command.add_argument('--stage', choices=('plan', 'implementation', 'integration', 'activation'))
+            command.add_argument('--task-id', action='append', default=[])
+    for action in ('context', 'record'):
+        command = subparsers.add_parser(action, help='Scoped context packet' if action == 'context' else 'Preview or apply a validated record event')
+        command.set_defaults(handler=task_commands.task_operation)
+        command.add_argument('task')
+        command.add_argument('--project')
+        command.add_argument('--json', action='store_true')
+        if action == 'context':
+            command.add_argument('--operation', choices=('plan', 'implement', 'review', 'integrate', 'resume'), required=True)
+            command.add_argument('--task-id', action='append', default=[])
+        else:
+            command.add_argument('--input', required=True)
+            command.add_argument('--apply', action='store_true')
+            command.add_argument('--proposal-digest')
     config = subparsers.add_parser('config', help='Inspect or set validated project settings')
     subs = config.add_subparsers(dest='config_action', required=True)
     for operation in ('show', 'set'):

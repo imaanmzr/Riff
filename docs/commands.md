@@ -1,5 +1,9 @@
 # Riff commands
 
+Schema-3 tasks support `context`, preview/apply `record`, stage-specific `check`,
+and explicit `migrate --to 3`. See [scoped execution](scoped-workflow.md) for the
+flow and compatibility rules. Installing a skill never upgrades existing tasks.
+
 `riff elicit "TOPIC"` or `riff elicit --task TASK` prints an interview-only prompt.
 Agent workflow commands also accept `--elicit [--focus TEXT]`; standalone `elicit`
 accepts `--focus` directly. Deterministic utilities do not accept these modifiers.

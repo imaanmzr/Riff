@@ -37,7 +37,11 @@ def overlaps(left, right):
 
 
 def propose(plan, run, config, host, context=None):
-    errors = validate(plan, run, context)
+    scoped = None
+    if plan.get('schema_version') == 3:
+        from riff_core.evaluation import evaluate
+        scoped = evaluate(plan, run, context)
+    errors = scoped['global_errors'] if scoped else validate(plan, run, context)
     if errors: return {'errors': errors, 'assignments': [], 'deferred': {}}
     cap = integer(config['max_parallel'], 'max_parallel', 1)
     if host.get('parallel_agents') is not True: cap = 1
@@ -59,7 +63,7 @@ def propose(plan, run, config, host, context=None):
     remaining = max(0, limit - spent - reserved)
     slots = max(0, cap - len(active))
     output = {'errors': [], 'assignments': [], 'deferred': {}, 'remaining_tokens': remaining}
-    eligible = ready(plan, run, context)
+    eligible = scoped['eligible_tasks'] if scoped and run.get('status') == 'running' else ready(plan, run, context)
     for tid in eligible:
         task, record = tasks[tid], records[tid]
         attempt = integer(record.get('routing', {}).get('attempts', 0), 'attempts')
@@ -100,7 +104,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     try:
         inputs = [json.loads(Path(getattr(args,n)).read_text(encoding='utf-8')) for n in ('plan','run','config','host')]
-        ctx = live_context(args.plan, args.project) if inputs[0].get('schema_version') == 2 else None
+        ctx = live_context(args.plan, args.project) if inputs[0].get('schema_version') in (2, 3) else None
         result = propose(*inputs, context=ctx)
         print(json.dumps(result,indent=2)); sys.exit(bool(result['errors']))
     except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:

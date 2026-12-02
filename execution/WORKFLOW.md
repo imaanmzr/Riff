@@ -1,6 +1,12 @@
 # Engineering workflow 0.2 — Execution
 
 ## Entry and authority
+For schema 3, use [Scoped workflow](../planning/V3.md) and its shared evaluator.
+The legacy whole-run freshness rules below continue to apply only to v1/v2.
+Keep original execution intent across corrective planning; after required current
+reviews and reconciliation, continue authorized execution. Explicit plan/replan
+requests still stop at their requested boundary. Do not reset review rounds on replan.
+
 Use for explicit execute/implement requests. Planning remains planning-only.
 Read the repository instructions, planning/WORKFLOW.md, accepted plan and
 project configuration. Do not invent READY status. If planning is incomplete,

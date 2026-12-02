@@ -1,0 +1,176 @@
+{
+  "status": "complete",
+  "baseline": "4b9256bcf45022d53031b543a4b89ce1ea130d2a",
+  "candidate_manifest": "candidate-manifest.json",
+  "candidate_manifest_digest": "f14860e6f42e91e9adb1711de4d247b514576d26292e75f3cad602c7a0f18556",
+  "regression_tests": 239,
+  "skipped": 5,
+  "skip_reason": "Five Windows symlink creation cases require privileges unavailable in this session.",
+  "checks": [
+    {
+      "name": "planning",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "planning/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 34.650782900000195,
+      "tests": 93,
+      "skipped": 0,
+      "evidence": "checks/planning.log"
+    },
+    {
+      "name": "execution",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "execution/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.2817759000026854,
+      "tests": 12,
+      "skipped": 0,
+      "evidence": "checks/execution.log"
+    },
+    {
+      "name": "recovery",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "recovery/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.271274700000504,
+      "tests": 21,
+      "skipped": 1,
+      "evidence": "checks/recovery.log"
+    },
+    {
+      "name": "routing",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "routing/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7546013999999559,
+      "tests": 30,
+      "skipped": 0,
+      "evidence": "checks/routing.log"
+    },
+    {
+      "name": "distribution",
+      "command": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "distribution/tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 142.90068469999824,
+      "tests": 83,
+      "skipped": 4,
+      "evidence": "checks/distribution.log"
+    },
+    {
+      "name": "parity",
+      "command": [
+        "python",
+        "-B",
+        "tools/sync_references.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.28031230000124197,
+      "tests": null,
+      "skipped": 0,
+      "evidence": "checks/parity.log"
+    },
+    {
+      "name": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.17219289999775356,
+      "tests": null,
+      "skipped": 0,
+      "evidence": "checks/whitespace.log"
+    }
+  ],
+  "package_qualification": {
+    "command": [
+      "C:\\Users\\mazreati.iman\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+      "-B",
+      "C:\\repos\\Personals\\Riff\\tools\\verify_release.py",
+      "--output-dir",
+      "C:\\repos\\Personals\\Riff\\dist\\workflow-v3-qualification-20261202-final"
+    ],
+    "cwd": "C:\\repos\\Personals\\Riff",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 154.64832490000117,
+    "cleanup": "process tree terminated",
+    "stdout_truncated": false,
+    "stderr_truncated": false,
+    "evidence": "checks/packages.log",
+    "output": "dist/workflow-v3-qualification-20261202-final"
+  },
+  "independent_review": "final-review.json",
+  "paired_record_replays": {
+    "evidence": "paired-replays.json",
+    "runs": 24,
+    "status": "passed",
+    "kind": "controlled record replays"
+  },
+  "actual_toy_implementations": {
+    "evidence": "live-fixture-checks.json",
+    "runs": 24,
+    "status": "passed",
+    "independent_review": "live-fixture-review.json"
+  },
+  "token_savings": null,
+  "limitations": [
+    "Actual provider tokens and full host end-to-end cost/quality comparisons are unmeasured.",
+    "Context payload bytes and controlled record/fixture results are explicit proxies, not token savings or production finance qualification."
+  ],
+  "target_projects": "No Wira or Orkestra task records modified.",
+  "cleanup": "All root test/package sessions exited; package job verified process-tree termination; independent reviewer reports no remaining processes.",
+  "portable_plan_review": "record-plan-review.json",
+  "candidate_revision": "sha256:f14860e6f42e91e9adb1711de4d247b514576d26292e75f3cad602c7a0f18556",
+  "portable_record_gate": {
+    "command": [
+      "python",
+      "-B",
+      "execution/gates.py",
+      "docs/work/workflow-v3/plan.json",
+      "docs/work/workflow-v3/run.json",
+      "--project",
+      "C:\\repos\\Personals\\Riff"
+    ],
+    "exit_code": 0,
+    "errors": []
+  }
+}

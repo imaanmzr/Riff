@@ -22,7 +22,9 @@ class Features(unittest.TestCase):
         (self.root / '.riff').mkdir()
         (self.root / '.riff/project.json').write_text('{}')
         (self.root / 'source.py').write_text('value = 1\n')
-        self.cli('new', 'demo', '--title', 'Demo')
+        # Existing v2 behavior is a compatibility contract, independent of the
+        # qualified default for newly authored tasks.
+        self.cli('new', 'demo', '--title', 'Demo', '--schema-version', '2')
         self.task = self.root / 'docs/riff/demo'
 
     def cli(self, *args):

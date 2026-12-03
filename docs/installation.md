@@ -11,18 +11,19 @@ Claude Code. An agent without skill discovery can read `SKILL.md` by path.
 Clone the public repository before running the installation commands below:
 
 ```bash
-git clone --branch v1.0.0-rc.1 --depth 1 https://github.com/imaanmzr/Riff.git
+git clone --branch v1.0.0 --depth 1 https://github.com/imaanmzr/Riff.git
 cd Riff
 ```
 
 If you downloaded a source archive instead, extract it and open a terminal in
 the directory containing `install_cli.py`.
 
-Use the [GitHub prerelease](https://github.com/imaanmzr/Riff/releases/tag/v1.0.0-rc.1)
-for this exact candidate. Its wheel/source archive uses Python's normalized
-version `1.0.0rc1`; the CLI and skill display `1.0.0-rc.1`. Install a downloaded
-wheel with `pipx install /path/to/riff_workflow-1.0.0rc1-py3-none-any.whl`.
-No package-index publication is assumed by these instructions.
+Use the [1.0.0 release](https://github.com/imaanmzr/Riff/releases/tag/v1.0.0)
+for this version. The wheel, source archive, CLI, and skill all use `1.0.0`.
+Install a downloaded wheel with
+`pipx install /path/to/riff_workflow-1.0.0-py3-none-any.whl`.
+No package-index publication is assumed by these instructions. The 1.0.0-rc.1
+packages remain available from their prerelease and are not this version.
 
 ## Install the terminal utility
 
@@ -152,15 +153,17 @@ index.
 ## Configure and update
 
 <a id="upgrade-to-080"></a>
+<a id="upgrade-to-100-rc1"></a>
+<a id="upgrade-to-100"></a>
 
-### Upgrade to 1.0.0-rc.1
+### Upgrade to 1.0.0
 
-In your Riff source checkout, first select the candidate. Commit or preserve any
+In your Riff source checkout, first select the release. Commit or preserve any
 local changes before switching revisions; do not force a checkout.
 
 ```bash
-git fetch origin tag v1.0.0-rc.1
-git switch --detach v1.0.0-rc.1
+git fetch origin tag v1.0.0
+git switch --detach v1.0.0
 ```
 
 Update the terminal utility from your latest Riff checkout, then update the skill
@@ -184,7 +187,7 @@ riff update --project /path/to/my-app --host codex
 ```
 
 Use your original `--prefix` if you installed the utility in a custom location.
-The version should report `Riff 1.0.0-rc.1`. The skill update completes before the
+The version should report `Riff 1.0.0`. The skill update completes before the
 configuration wizard opens. Answer `no` at `Save configuration?` to retain your
 saved settings. Reconcile any locally edited skill files before updating them.
 
@@ -193,11 +196,15 @@ To find saved task IDs and preview migrating one, run in the target project.
 ```bash
 riff status
 riff migrate refunds
+riff migrate refunds --to 3
 ```
 
-Migration is optional. Applying `riff migrate refunds --apply` creates a backup,
-upgrades `plan.json`, archives prior reviews, and returns the plan to DRAFT for
-review. See [migration and recovery](features.md#compare-checkpoint-and-migrate).
+Migration is optional. A command without `--to` upgrades a schema-1 plan to
+schema 2 and leaves a schema-2 plan unchanged. `riff migrate refunds --to 3`
+previews the schema-3 upgrade from schema 1 or 2. Applying either form creates
+a backup, upgrades `plan.json`, archives prior reviews, and returns the plan to
+DRAFT for review. The skill update does not migrate tasks. See
+[migration and recovery](features.md#compare-checkpoint-and-migrate).
 
 ### Change settings or refresh a project skill
 

@@ -13,7 +13,7 @@ See [elicitation](questioning.md) for continuation and request-lifetime rules.
 the project guide. No task or request argument is needed. It works without Riff
 configuration and changes no files itself. See [onboarding](onboarding.md).
 
-This reference covers Riff 1.0.0-rc.1. See [Readable plans and investigation
+This reference covers Riff 1.0.0. See [Readable plans and investigation
 workflows](features.md) for detailed examples of exports, profiles, and reports.
 
 Run `riff --help` for the command list and examples. Every command has its own
@@ -68,7 +68,7 @@ your-project/
   .riff/
     project.json
   docs/
-    work/
+    riff/
       refunds/
         plan.md
         plan.json
@@ -165,17 +165,21 @@ Inspection never edits the reviewed plan, migrates records or starts agent work.
 riff migrate old-task
 riff migrate old-task --manifest source-files.json
 riff migrate old-task --apply --manifest source-files.json
+riff migrate old-task --to 3
+riff migrate old-task --to 3 --apply
 ```
 
 Migration keeps its JSON result and adds `guidance.remaining_errors` and concrete
-`next_steps`. The optional manifest is a nonempty JSON array of project-relative
-source files, such as `["src/service.py", ".riff/project.json"]`. It captures
-actual source, authored and effective-configuration fingerprints during a legacy
-upgrade. It rejects traversal and self-binding to plan/run/checkpoint state.
-Preview writes nothing; apply backs up the exact old plan and leaves DRAFT with
-old reviews archived. Complete missing requirements/checks, obtain current review,
-and reconcile old execution/checkpoints before resuming. Already-v2 binding changes
-belong in a reviewed replan.
+`next_steps`. Without `--to`, schema 1 upgrades to schema 2 and schema 2 stays
+on schema 2. `--to 3` is the explicit schema-3 upgrade from schema 1 or 2.
+Downgrades are rejected. The optional manifest is a nonempty JSON array of
+project-relative source files, such as `["src/service.py", ".riff/project.json"]`.
+It captures actual source, authored and effective-configuration fingerprints
+during an upgrade. It rejects traversal and self-binding to plan/run/checkpoint
+state. Preview writes nothing; apply backs up the exact old plan and leaves DRAFT
+with old reviews archived. Complete missing requirements/checks, obtain current
+review, and reconcile old execution/checkpoints before resuming. Binding changes
+on a plan that is already at the target schema belong in a reviewed replan.
 
 ## Render options
 
@@ -228,30 +232,35 @@ For `config` and `profile`, put them after the nested command, for example
 | `configure` | `--host HOST`, `--git local\|track`, `--untrack` with `--git local` |
 | `update` | `--host HOST` |
 | `doctor` | `--host HOST` |
-| `new TASK` | `--title TEXT`, `--route small\|standard\|complex\|critical` (default `standard`), `--profile NAME`, `--detail concise\|full`, `--diagrams auto\|none` |
+| `onboard` | `--host HOST` (default `codex`), `--elicit`, `--focus TEXT` |
+| `new TASK` | `--schema-version 2\|3` (default `3`), `--title TEXT`, `--route small\|standard\|complex\|critical` (default `standard`), `--profile NAME`, `--detail concise\|full`, `--diagrams auto\|none` |
 | `status [TASK]` | `--details`, `--json` |
-| `prompt TASK` | `--action plan\|execute\|resume\|audit` (default `plan`), `--host HOST` (default `codex`) |
+| `prompt TASK` | `--action plan\|execute\|resume\|audit\|elicit` (default `plan`), `--host HOST` (default `codex`), `--elicit`, `--focus TEXT` |
 | `validate TASK` | `--execution` |
 | `route TASK` | Required `--host HOST` |
-| `plan`, `design`, `documentation` (`docs`), `architecture`, `review`, `audit`, `research` | Required quoted request **or** `--task TASK`, plus `--host HOST` (default `codex`) |
-| `debug` | Required quoted symptom **or** `--task TASK`, `--host HOST`, `--command-timeout SECONDS`, `--total-timeout SECONDS` |
-| `execute TASK`, `resume TASK`, `handoff TASK` | `--host HOST` (default `codex`) |
-| `replan TASK` | Required `--reason TEXT`, `--host HOST` (default `codex`) |
+| `elicit` | Required quoted topic **or** `--task TASK` (not both), `--host HOST` (default `codex`), `--focus TEXT` |
+| `plan`, `design`, `documentation` (`docs`), `architecture`, `review`, `audit`, `research` | Required quoted request **or** `--task TASK`, plus `--host HOST` (default `codex`), `--elicit`, `--focus TEXT` |
+| `debug` | Required quoted symptom **or** `--task TASK`, `--host HOST`, `--command-timeout SECONDS`, `--total-timeout SECONDS`, `--elicit`, `--focus TEXT` |
+| `execute TASK`, `resume TASK`, `handoff TASK` | `--host HOST` (default `codex`), `--elicit`, `--focus TEXT` |
+| `replan TASK` | Required `--reason TEXT`, `--host HOST` (default `codex`), `--elicit`, `--focus TEXT` |
 | `show TASK` | `--detail concise\|full`, `--diagrams auto\|none`, `--json` |
-| `explain TASK`, `check TASK` | `--json` |
+| `explain TASK` | `--json` |
+| `check TASK` | `--json`, `--stage plan\|implementation\|integration\|activation`, repeatable `--task-id ID` |
+| `context TASK` | Required `--operation plan\|implement\|review\|integrate\|resume`, repeatable `--task-id ID`, `--json` |
+| `record TASK` | Required `--input EVENT.json`, `--apply`, `--proposal-digest DIGEST`, `--json` |
 | `graph TASK` | `--output PATH`, `--overwrite`, `--json` when writing to the terminal |
 | `render TASK` (`export`) | See [Render options](#render-options) |
 | `diff TASK` | Required `--against PATH` |
 | `checkpoint TASK` | Required `--manifest PATH` and `--expected-generation N` |
 | `reconcile TASK` | Required `--manifest PATH` |
-| `migrate TASK` | `--apply` |
+| `migrate TASK` | `--to 2\|3`, `--apply`, `--manifest PATH` |
 | `config show` | `--effective`, `--task TASK`, `--json` |
 | `config set KEY VALUE` | Values accept JSON or plain text |
 | `profile list`, `profile show NAME` | `--json` |
 
-`diff`, `checkpoint`, `reconcile`, `migrate`, and profile inspection already print
-JSON. The parser also accepts `--json` for these operations and `config set`, but
-it does not change their output. `render` accepts that flag too and still prints
+`context`, `record`, `diff`, `checkpoint`, `reconcile`, `migrate`, and profile
+inspection already print JSON. The parser also accepts `--json` for these
+operations and `config set`, but it does not change their output. `render` accepts that flag too and still prints
 a confirmation after writing the export. Use `show --json` to inspect plan data
 in JSON. `debug` inherits the Codex host default and effective timeouts, which
 default to 60 seconds per command and 300 seconds total. Setup commands prompt
@@ -267,20 +276,24 @@ for a host when it is omitted. `doctor` inspects all hosts by default.
 | `riff configure --git local --untrack` | Stage removal of tracked Riff files and retain local copies |
 | `riff update` | Update a project's skill using the installed Riff version |
 | `riff doctor` | Inspect project settings and discover installed skill files |
-| `riff new TASK` | Create draft planning records for a new task |
-| `riff status [TASK]` | Show recorded plan/execution status and blocker counts |
+| `riff onboard` | Print a prompt to create or refresh the project guide |
+| `riff new TASK` | Create draft planning records for a new task (schema 3 unless `--schema-version 2`) |
+| `riff status [TASK]` | Show evaluated readiness, progress, reviews, and the next action |
 | `riff prompt TASK` | Print the agent-chat prompt for a task |
-| `riff validate TASK` | Validate plan records and live bindings for v2 READY plans |
+| `riff elicit` | Print an interview-only prompt for a topic or saved task |
+| `riff validate TASK` | Validate plan structure; schema 2 and 3 READY plans also check live bindings |
 | `riff route TASK --host HOST` | Propose dispatch assignments from saved records |
 | `riff show TASK` | Read the plan with its current evaluation |
 | `riff explain TASK` | Explain blockers, evidence gaps, and next actions |
-| `riff check TASK` | Evaluate structure, reviews, freshness, and execution eligibility |
+| `riff check TASK` | Evaluate structure, reviews, freshness, and the requested stage |
+| `riff context TASK --operation OPERATION` | Print the scoped context packet for schema 3 |
+| `riff record TASK --input EVENT.json` | Preview a record event; `--apply` requires the preview digest |
 | `riff graph TASK` | Emit the task dependency graph as Mermaid |
 | `riff render TASK` or `riff export TASK` | Export Markdown or offline HTML to `--output PATH` |
 | `riff diff TASK --against SNAPSHOT` | Compare a task with a prior directory or checkpoint |
 | `riff checkpoint TASK` | Save state using `--manifest PATH --expected-generation N` |
 | `riff reconcile TASK --manifest PATH` | Print a recovery proposal for inspection |
-| `riff migrate TASK [--apply]` | Preview or apply legacy plan migration |
+| `riff migrate TASK [--to 2\|3] [--apply]` | Preview or apply a schema upgrade |
 | `riff config show --effective [--task TASK]` | Show resolved settings and their provenance |
 | `riff config set KEY VALUE` | Validate and save a supported project setting |
 | `riff profile list` or `riff profile show NAME` | Inspect available workflow profiles |
@@ -300,6 +313,8 @@ target project. They use `$riff` by default. Pass `--host cursor`,
 
 | Command | Purpose |
 | --- | --- |
+| `riff onboard` | Create or refresh the project guide; no task argument |
+| `riff elicit "TOPIC"` | Interview only, then stop; use `--task TASK` instead of a topic |
 | `riff plan "REQUEST"` | Plan a change and stop after plan review |
 | `riff design "REQUEST"` | Compare designs and recommend an approach |
 | `riff documentation "REQUEST"` or `riff docs "REQUEST"` | Request documentation advice or a scoped edit |
@@ -314,8 +329,10 @@ target project. They use `$riff` by default. Pass `--host cursor`,
 | `riff replan TASK --reason "CHANGE"` | Revise the plan while preserving history and invalidating stale reviews |
 
 Use `--task TASK` in place of a quoted request to refer to an existing task,
-such as `riff review --task refunds`. The execute, resume, and replan commands
-take the saved task ID directly.
+such as `riff review --task refunds`. The execute, resume, handoff, and replan
+commands take the saved task ID directly. Add `--elicit` to any of these agent
+prompts, and optional `--focus "subproblem"`, to deepen open decisions before
+the original action continues. `onboard` and `elicit` accept the same flags.
 
 ## Start a task
 
@@ -325,8 +342,9 @@ riff new refunds --title "Partial refunds" --route critical
 riff plan --task refunds --host cursor
 ```
 
-`new` creates `plan.md` and a DRAFT schema-v2 `plan.json` in the configured task-record
-folder. The initial route is provisional until the planning agent inspects
+`new` creates `plan.md` and a DRAFT schema-3 `plan.json` in the configured task-record
+folder. Pass `--schema-version 2` to create a legacy schema-2 draft instead.
+The initial route is provisional until the planning agent inspects
 the task. A Git HEAD value is recorded if available. The planning agent still
 needs to inspect uncommitted changes and define requirements. Task creation
 refuses to overwrite an existing task. IDs may contain letters, digits,
@@ -345,7 +363,7 @@ riff execute refunds --host cursor
 riff resume refunds --host claude
 ```
 
-`riff prompt TASK --action plan|execute|resume|audit` remains available.
+`riff prompt TASK --action plan|execute|resume|audit|elicit` remains available.
 Execution begins when you send the execution prompt in the host.
 
 ## Inspect and validate
@@ -356,6 +374,8 @@ riff status refunds --json
 riff status refunds --details --json
 riff explain refunds
 riff check refunds --json
+riff check refunds --stage implementation --task-id T1
+riff context refunds --operation implement --task-id T1
 riff doctor --host cursor
 riff validate refunds
 riff validate refunds --execution
@@ -364,8 +384,11 @@ riff validate refunds --execution
 Status reads saved records. Doctor checks local configuration and skill locations.
 The active editor must confirm skill discovery and actual model access.
 Plan validation checks structure, so a structurally valid DRAFT may pass. For a
-v2 plan marked READY, it also checks live authored documents, behavioral
-configuration, source fingerprints, and current review bindings. `riff check`
+schema 2 or 3 plan marked READY, it also checks live authored documents,
+behavioral configuration, source fingerprints, and current review bindings.
+`riff check` defaults to the planning stage for schema 3. Add `--stage` and
+`--task-id` for implementation, integration, or a single task. Those flags
+require schema 3. `riff check`
 evaluates readiness even for a draft and explains failures and unknown evidence.
 Use execution validation to check readiness and execution evidence together. It reads
 `plan.json` and `run.json` from the task folder. Preserve these filenames when

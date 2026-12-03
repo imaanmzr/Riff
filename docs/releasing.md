@@ -1,8 +1,15 @@
 # Releasing Riff
 
-The current candidate is `1.0.0-rc.1`, tagged `v1.0.0-rc.1`; Python distribution
-metadata normalizes it to `1.0.0rc1`. A GitHub prerelease is separate from stable
-1.0.0 and from a package-index or plugin-marketplace submission.
+The current release is `1.0.0`, tagged `v1.0.0`. Python package metadata uses
+the same version. It is a stable release, separate from the published
+`v1.0.0-rc.1` prerelease (`1.0.0rc1` on the package archives) and from a
+package-index or plugin-marketplace submission. Notes for this release are
+[docs/releases/1.0.0.md](releases/1.0.0.md).
+
+The [release-candidate workflow](../.github/workflows/release.yml) publishes only
+tags matching `v*-rc.*`, and only as GitHub prereleases with `latest=false`.
+Stable `v1.0.0` is published with the manual steps below. Do not point that
+workflow at `1.0.0`; its version check accepts only an `-rc.N` suffix.
 
 ## Prepare and qualify
 
@@ -30,9 +37,29 @@ Branch/PR CI uses read-only permissions and pinned action commits. It exercises 
 and Linux on Python 3.10/3.13; it does not certify live agent-host sessions.
 Record actual checks and support limits in the release notes.
 
-## Publish the GitHub prerelease
+## Publish stable 1.0.0
 
-The normal path is the [Release candidate workflow](../.github/workflows/release.yml).
+Use the [GitHub release form](https://github.com/imaanmzr/Riff/releases/new) or
+GitHub CLI with an authenticated account that can write to the repository.
+Publish only packages from the CI run that qualified this exact commit.
+
+1. Verify no existing tag or release uses `v1.0.0`. Create an annotated tag
+   pointing at the reviewed CI-qualified commit, then push that tag. Never
+   replace an already published tag.
+2. Draft a release titled `Riff 1.0.0` using
+   [the release notes](releases/1.0.0.md). Leave **This is a pre-release**
+   unchecked. This release may be marked latest.
+3. Attach the wheel, `.tar.gz` source distribution, `SHA256SUMS` and
+   `package-verification.json` from the qualified run. GitHub's automatic source
+   ZIP/tar archives do not replace the install-tested distribution assets.
+4. Inspect the draft, then publish. Download the attached packages and verify
+   their hashes against `SHA256SUMS`. Check the tag target, release URL, assets,
+   and that `prerelease` is false. Record those facts in the release task evidence.
+
+## Publish a GitHub prerelease
+
+The normal path for a future release candidate is the
+[Release candidate workflow](../.github/workflows/release.yml).
 After the reviewed commit passes branch CI, push its annotated RC tag only. Do
 not create a GitHub release in the web UI first; the workflow owns release
 creation and uploads the qualified packages. That tag push reuses all
@@ -53,12 +80,14 @@ The following steps also describe that manual path.
 Use the [GitHub release form](https://github.com/imaanmzr/Riff/releases/new) or
 GitHub CLI with an authenticated account that can write to the repository.
 
-1. Verify no existing tag/release conflicts with the candidate. Create an
-   annotated `v1.0.0-rc.1` tag pointing to the exact reviewed CI-qualified commit,
-   then push that tag. Never replace an already published candidate tag.
-2. Draft a release titled `Riff 1.0.0-rc.1` using
-   [the release notes](releases/1.0.0-rc.1.md). Mark **This is a pre-release**;
-   do not designate it as the latest stable release.
+1. Verify no existing tag or release conflicts with the candidate. Create an
+   annotated tag such as `v1.2.0-rc.1` pointing to the exact reviewed
+   CI-qualified commit, then push that tag. The tag must match
+   `distribution/version.py`. Never replace an already published tag, including
+   `v1.0.0-rc.1`.
+2. Draft a release titled `Riff <version>` using
+   `docs/releases/<version>.md`. Mark **This is a pre-release**; do not designate
+   it as the latest stable release.
 3. Attach the wheel, `.tar.gz` source distribution, `SHA256SUMS` and
    `package-verification.json` from the qualified run. GitHub's automatic source
    ZIP/tar archives do not replace the install-tested distribution assets.
@@ -73,8 +102,9 @@ and [PyPA version normalization](https://packaging.python.org/en/latest/specific
 ## Repository page
 
 Required for this project: clear README and exact-version installation steps,
-license/notices in packages, changelog/RC notes with upgrade instructions and
-known limitations, passing qualification, an accurate tag and marked prerelease.
+license/notices in packages, changelog and release notes with upgrade
+instructions and known limitations, passing qualification, and an accurate tag.
+Mark a release candidate as a prerelease. Leave stable 1.0.0 unmarked.
 GitHub itself does not require a website, a perfect community score or PyPI
 publication to create a release.
 
@@ -83,7 +113,7 @@ template. Additional [GitHub community recommendations](https://docs.github.com/
 include a code of conduct and a security reporting policy. Before adding these,
 choose a real maintainer contact/private reporting channel and enforcement
 process. Do not publish an invented contact or claim private reporting is enabled
-without checking repository settings. These are follow-ups, not RC release gates.
+without checking repository settings. These are follow-ups, not 1.0.0 release gates.
 
 Keep the About description accurate. Useful optional topics are `coding-agents`,
 `developer-tools`, `workflow`, `codex`, and `cursor`. A separate GitHub Pages

@@ -19,8 +19,10 @@ this repository, the root `AGENTS.md` points to the same workflow.
 
 Store the human-readable plan in `plan.md` and structured data in `plan.json`.
 Use the [templates](templates/plan.md) as starting points and replace example
-values with evidence from the target project. New CLI tasks use schema v2;
-[Record contracts](RECORDS.md) explains fields and review bindings.
+values with evidence from the target project. New CLI tasks use schema 3.
+Pass `riff new TASK --schema-version 2` for the legacy contract.
+[Scoped workflow](V3.md) defines stage readiness; [Record contracts](RECORDS.md)
+explains schema 2 fields and review bindings.
 
 Choose supporting guides for the work at hand:
 
@@ -46,6 +48,6 @@ python3 planning/tests/test_reports.py
 python3 planning/tests/test_presentation.py
 ```
 
-Validation checks structure and, for v2 READY plans, current review bindings.
+Validation checks structure and, for schema 2 and 3 READY plans, current review bindings.
 It cannot establish the truth of recorded evidence. The
 [behavioral scenarios](tests/scenarios.md) provide additional evaluation cases.

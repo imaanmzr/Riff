@@ -42,8 +42,10 @@ riff export retry-bug --format html --output readable-plan.html
 
 `show` displays the plan. `explain` describes blockers, evidence gaps and next
 actions. `check` evaluates structure, consistency, live review bindings, freshness
-and execution eligibility, returning nonzero if required evidence fails or is
-unknown. These checks cannot prove semantic correctness or review independence.
+and the requested stage, returning nonzero if required evidence fails or is
+unknown. For schema 3, the default stage is planning; pass `--stage` and
+`--task-id` for implementation, integration, or one task. These checks cannot
+prove semantic correctness or review independence.
 `status` evaluates current evidence by default and shows progress, candidate-bound
 reviews, dependency waits and a next action/command. Select a task to see every
 implementation task; `--details` adds full review history and gate findings. JSON
@@ -123,6 +125,8 @@ riff checkpoint retry-bug --manifest source-files.json --expected-generation 0
 riff reconcile retry-bug --manifest source-files.json
 riff migrate old-task
 riff migrate old-task --apply
+riff migrate old-task --to 3
+riff migrate old-task --to 3 --apply
 ```
 
 Diff accepts a prior task directory or checksummed checkpoint file. It reports
@@ -134,15 +138,18 @@ The manifest is a JSON array of project-relative files; checkpoint state lives a
 actually observed (0 initially). Stale writers fail without automatic retries.
 Reconcile only prints a proposal and never adopts it or replays external actions.
 
-Migration previews by default. Applying writes only plan.json, preserves exact
-backup bytes and extension fields, archives reviews, increments revision and
-sets DRAFT. Old execution bindings remain stale until reviewed reconciliation.
-The JSON result includes remaining v2 errors and concrete next steps. Optional
+Migration previews by default. Without `--to`, schema 1 upgrades to schema 2
+and schema 2 is left unchanged. `--to 3` is required to adopt schema 3 from
+schema 1 or 2. Applying writes only plan.json, preserves exact backup bytes and
+extension fields, archives reviews, increments revision and sets DRAFT. Old
+execution bindings remain stale until reviewed reconciliation. The JSON result
+includes remaining errors for the target schema and concrete next steps. Optional
 `--manifest source-files.json` captures current source/authored/configuration
-bindings from an explicit file inventory during a legacy upgrade, including during
+bindings from an explicit file inventory during an upgrade, including during
 read-only preview. It neither invents missing requirements/reviews nor changes
 the original source baseline. Reconcile existing run/checkpoint records after
-review; those files are not changed by migration.
+review; those files are not changed by migration. Installing a skill never
+migrates task records.
 Read [Record contracts](../planning/RECORDS.md) for schema and review binding details.
 
 ## Token usage and budgets

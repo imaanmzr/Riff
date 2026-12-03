@@ -52,11 +52,15 @@ records default to `docs/riff/<task-id>/`:
   These do not enter automatic review bindings or source inventories. Explicit
   user bindings retain normal freshness checks. See [continuity](continuity.md).
 
-Schema v2 binds plan reviews to authored documents, behavioral configuration,
-and source fingerprints. A recorded READY status can become stale when those
-inputs change. Legacy plans remain readable; explicit migration backs up the
-original record, replaces `plan.json`, and returns the plan to DRAFT for review.
-See [Record contracts](../planning/RECORDS.md).
+Schema 2 binds plan reviews to authored documents, behavioral configuration,
+and source fingerprints. Schema 3 keeps those bindings and adds stage
+prerequisites and evidence tied to the accepted behavior contract. A recorded
+READY status can become stale when those inputs change. Legacy plans remain
+readable. Explicit migration backs up the original record, replaces `plan.json`,
+and returns the plan to DRAFT for review. A schema-1 plan migrates to schema 2
+unless `--to 3` is set. Schema 2 stays on schema 2 until that same explicit
+upgrade. See [Record contracts](../planning/RECORDS.md) and
+[Scoped workflow](../planning/V3.md).
 
 Routing reads the plan and execution records with host capability and budget
 settings. It proposes assignments; the coordinator checks the proposal and uses

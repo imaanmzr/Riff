@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 — 2026-12-03
+
+First stable release. See [release notes](docs/releases/1.0.0.md) for installation,
+upgrade, and compatibility. Schema 3 is the default for new tasks; 1.0.0-rc.1
+records stay on their existing contract until an explicit migration.
 
 - Add schema-3 stage prerequisites, shared scoped evaluation/recovery, behavior-bound
   execution evidence, preserved execution intent and bounded failed review rounds.
@@ -8,15 +12,11 @@
   explicit `migrate --to 3`; existing v1/v2 tasks retain their current contract.
 - Preserve independent review coverage and capability floors while reusing unchanged
   evidence by verified applicability. Installation updates never migrate task records.
-
 - Add standalone `elicit` and composable `--elicit`/`--focus` options for agent
   actions, with request-scoped lifecycle and unchanged readiness gates.
-
 - Share adaptive, dependency-aware questioning across Riff actions; support deeper
   interviews on explicit chat request without new commands or readiness gates.
-
 - Add `riff onboard` to prepare agent discovery and a reusable project guide.
-
 - Default new task records to `docs/riff/`; preserve explicitly configured paths.
 
 ## 1.0.0-rc.1 — 2026-11-24

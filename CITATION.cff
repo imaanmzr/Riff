@@ -3,8 +3,8 @@ message: "If you use Riff, please cite it as software."
 title: "Riff"
 abstract: "A model-independent agent skill and CLI for planning, executing, reviewing, and resuming software engineering work."
 type: software
-version: 1.0.0-rc.1
-date-released: 2026-11-24
+version: 1.0.0
+date-released: 2026-12-03
 repository-code: "https://github.com/imaanmzr/Riff"
 license: MIT
 authors:
